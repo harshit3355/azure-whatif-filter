@@ -1,0 +1,173 @@
+{
+ "azure-cli_test_management_group_level_what_if.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_management_group_level_what_if.yaml (interaction 9, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": []
+ },
+ "azure-cli_test_resource_group_level_what_if.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_resource_group_level_what_if.yaml (interaction 7, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": []
+ },
+ "azure-cli_test_resource_group_level_what_if_ts.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_resource_group_level_what_if_ts.yaml (interaction 16, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": []
+ },
+ "azure-cli_test_subscription_level_what_if.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_subscription_level_what_if.yaml (interaction 7, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_subscription_level_what_if.yaml (interaction 10, GET operation result)",
+   "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_subscription_level_what_if_ts.yaml (interaction 15, GET operation result)"
+  ]
+ },
+ "azure-cli_test_subscription_level_what_if_with_short_circuiting.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_subscription_level_what_if_with_short_circuiting.yaml (interaction 7, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_subscription_level_what_if_with_short_circuiting.yaml (interaction 10, GET operation result)"
+  ]
+ },
+ "azure-cli_test_tenant_level_what_if.json": {
+  "source": "https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/recordings/test_tenant_level_what_if.yaml (interaction 9, GET operation result)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": []
+ },
+ "azure-powershell_MGLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 2, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_ProviderNoRbacAtManagementGroupScope.json (entry 1, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_ProviderNoRbacAtManagementGroupScope.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_MGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_MGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/MGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_BlankTemplate_ReturnsNoChange.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_BlankTemplate_ReturnsNoChange.json (entry 4, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_BlankTemplate_ReturnsNoChange.json (entry 5, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_BlankTemplate_ReturnsNoChange.json (entry 1, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_BlankTemplate_ReturnsNoChange.json (entry 2, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/Test_WhatIfWithNullableType.json (entry 4, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/Test_WhatIfWithNullableType.json (entry 5, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/Test_WhatIfWithUserDefinedTypes.json (entry 4, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/Test_WhatIfWithUserDefinedTypes.json (entry 5, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 4, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 5, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ProviderNoRbacAtResourceGroupScope.json (entry 4, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ProviderNoRbacAtResourceGroupScope.json (entry 5, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_DeleteResources_ReturnsDeleteChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_DeleteResources_ReturnsDeleteChanges.json (entry 10, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_DeleteResources_ReturnsDeleteChanges.json (entry 11, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_ModifyResources_ReturnsModifyChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ModifyResources_ReturnsModifyChanges.json (entry 230, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ModifyResources_ReturnsModifyChanges.json (entry 231, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 4, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 5, GET operation result)"
+  ]
+ },
+ "azure-powershell_RGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 4, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/RGLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 5, GET operation result)"
+  ]
+ },
+ "azure-powershell_SubLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 2, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ProviderNoRbacAtSubscriptionScope.json (entry 1, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ProviderNoRbacAtSubscriptionScope.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_SubLevelWhatIf_ModifyResources_ReturnsModifyChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ModifyResources_ReturnsModifyChanges.json (entry 27, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ModifyResources_ReturnsModifyChanges.json (entry 28, GET operation result)"
+  ]
+ },
+ "azure-powershell_SubLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_SubLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/SubLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_TenantLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_CreateResources_ReturnsCreateChanges.json (entry 2, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_ProviderNoRbacAtTenantScope.json (entry 1, GET operation result)",
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_ProviderNoRbacAtTenantScope.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_TenantLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_ResourceIdOnlyMode_ReturnsChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "azure-powershell_TenantLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json": {
+  "source": "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 1, GET operation result)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": [
+   "https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/SessionRecords/Microsoft.Azure.Commands.Resources.Test.ScenarioTests.DeploymentWhatIfTests/TenantLevelWhatIf_SetExcludeChangeType_HidesResourceChanges.json (entry 2, GET operation result)"
+  ]
+ },
+ "rest-api-specs_PostDeploymentWhatIfOnResourceGroup-2025-04-01.json": {
+  "source": "https://github.com/Azure/azure-rest-api-specs/blob/9fa4a09d309bcbcb4adfed7b1fe8c1bd4ad9f48d/specification/resources/resource-manager/Microsoft.Resources/deployments/stable/2025-04-01/examples/PostDeploymentWhatIfOnResourceGroup.json (API example, not a live recording)",
+  "guids": "as published (already zeroed upstream)",
+  "also_seen_in": []
+ },
+ "weekendclimber-BicepWhatIfReport_report.json": {
+  "source": "https://github.com/weekendclimber/BicepWhatIfReport/blob/8d6691d56b0bf600982c41907d11a32c03107a31/src/AzureDevOpsExtension/task/tests/report.json (MIT; a test fixture holding real what-if output)",
+  "guids": "replaced with zero-pattern GUIDs",
+  "also_seen_in": []
+ }
+}

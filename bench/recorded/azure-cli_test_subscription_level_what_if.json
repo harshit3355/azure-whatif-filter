@@ -1,0 +1,55 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2018-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test",
+    "name": "policy-for-what-if-test",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "westeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "before": {
+    "apiVersion": "2018-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test",
+    "name": "policy-for-what-if-test",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "westeurope",
+     "before": "northeurope",
+     "path": "properties.policyRule.if.equals",
+     "propertyChangeType": "Modify"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test"
+  }
+ ],
+ "status": "Succeeded"
+}

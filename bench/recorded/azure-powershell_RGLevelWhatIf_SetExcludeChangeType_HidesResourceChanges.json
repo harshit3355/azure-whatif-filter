@@ -1,0 +1,19 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps3244/providers/Microsoft.Storage/storageAccounts/ps3587",
+    "location": "East US",
+    "name": "ps3587",
+    "properties": {
+     "accountType": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps3244/providers/Microsoft.Storage/storageAccounts/ps3587"
+  }
+ ],
+ "status": "Succeeded"
+}

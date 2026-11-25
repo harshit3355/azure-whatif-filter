@@ -1,0 +1,94 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2018-05-01",
+    "id": "[format('/subscriptions/00000000-0000-0000-0000-000000000000/providers/{0}', concat('Microsoft.Authorization/policyDefinitions/', format('{0}_{1}', 'policy-for-what-if-test', if(greater(int(utcNow('%f')), 4), '2', '3'))))]",
+    "name": "', format('{0}_{1}', 'policy-for-what-if-test', if(greater(int(utcNow('%f')), 4), '2', '3'))))]",
+    "properties": {
+     "policyRule": {
+      "if": {
+       "equals": "westeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "{0}', concat('Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Unsupported",
+   "resourceId": "[format('/subscriptions/00000000-0000-0000-0000-000000000000/providers/{0}', concat('Microsoft.Authorization/policyDefinitions/', format('{0}_{1}', 'policy-for-what-if-test', if(greater(int(utcNow('%f')), 4), '2', '3'))))]",
+   "unsupportedReason": "Changes to the resource declared at 'properties.template.resources[1]' on line 1 and column 698 cannot be analyzed because its resource ID or API version cannot be calculated until the deployment is under way. Please see https://aka.ms/WhatIfUnidentifiableResource for more guidance."
+  }
+ ],
+ "diagnostics": [
+  {
+   "code": "NestedDeploymentShortCircuited",
+   "level": "Warning",
+   "message": "The nested deployment '/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Resources/deployments/nestedDeployment' at line '1' and column '1020' could not be expanded because it uses outer-mode evaluation and its template contains expressions that could not be evaluated. Please see https://aka.ms/WhatIfEvalStopped for more guidance.",
+   "target": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Resources/deployments/nestedDeployment"
+  }
+ ],
+ "potentialChanges": [
+  {
+   "after": {
+    "apiVersion": "2018-05-01",
+    "condition": "[greater(int(utcNow('%f')), 4)]",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test",
+    "name": "policy-for-what-if-test",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "westeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "before": {
+    "apiVersion": "2018-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test",
+    "name": "policy-for-what-if-test",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "westeurope",
+     "before": "northeurope",
+     "path": "properties.policyRule.if.equals",
+     "propertyChangeType": "Modify"
+    },
+    {
+     "after": "[greater(int(utcNow('%f')), 4)]",
+     "path": "condition",
+     "propertyChangeType": "Create"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policyDefinitions/policy-for-what-if-test"
+  }
+ ],
+ "status": "Succeeded"
+}

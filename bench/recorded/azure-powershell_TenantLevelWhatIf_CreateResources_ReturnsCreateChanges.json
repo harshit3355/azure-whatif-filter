@@ -1,0 +1,66 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/providers/Microsoft.Authorization/policyAssignments/location-lock",
+    "name": "location-lock",
+    "properties": {
+     "policyDefinitionId": "/providers/Microsoft.Management/managementGroups/myTestMG/providers/Microsoft.Authorization/policyDefinitions/policy2",
+     "scope": "/providers/Microsoft.Management/managementGroups/myTestMG"
+    },
+    "type": "Microsoft.Authorization/policyAssignments"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Authorization/policyAssignments/location-lock"
+  },
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/providers/Microsoft.Authorization/policyDefinitions/policy2",
+    "name": "policy2",
+    "properties": {
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Authorization/policyDefinitions/policy2"
+  },
+  {
+   "after": {
+    "apiVersion": "2018-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7396",
+    "location": "East US 2",
+    "name": "ps7396",
+    "type": "Microsoft.Resources/resourceGroups"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7396"
+  },
+  {
+   "after": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7396/providers/Microsoft.Storage/storageAccounts/ps3089",
+    "location": "East US",
+    "name": "ps3089",
+    "properties": {
+     "accountType": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7396/providers/Microsoft.Storage/storageAccounts/ps3089"
+  }
+ ],
+ "status": "Succeeded"
+}

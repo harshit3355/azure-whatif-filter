@@ -138,6 +138,47 @@ Labels: `real` is a change the page says it makes (the tutorial drops tag `Owner
 
 Limits of this set: the aim was 20 or more real lines and I found 17 (13 distinct). The docs examples are illustrative, and 6 of the 17 are stack drift rather than edits. The real lines are mostly tags, SKUs and ports that no rule touches, so 0 hidden mostly shows that the type-specific rules do not reach them; it does not show that no deliberate edit can be hidden. The pretty text has no before state, so the `privateIPAddress` condition is not exercised here (unit tests cover it on JSON input). No already-seen lines were re-labelled: a scan of the unknown lines in the old corpus found no reporter statement of an intended change beyond #208, which was already `real`.
 
+### Recorded API responses (real JSON, not the old split)
+
+`bench/recorded/` holds 24 distinct `WhatIfOperationResult` JSON bodies, one file per response, taken from 57 responses found in public repositories (identical polls were merged; `bench/recorded/sources.json` gives the source URL, commit SHA and the merged copies for each file). Run once on the rules as they are (`go run ./cmd/bench -recorded bench/recorded -labels bench/recorded/labels.json -out reports/recorded.md`); no rule was changed after seeing it.
+
+| source | commit | responses | distinct |
+|---|---|---|---|
+| Azure/azure-cli, `resource/tests/latest/recordings/test_*what_if*.yaml` (live recordings, MIT) | `eb893a4` | 9 standard (12 more use the deployment-stack schema and are not read) | 6 |
+| Azure/azure-powershell, `Resources.Test/SessionRecords/...DeploymentWhatIfTests/*.json` (live recordings) | `050dbd9` | 46 | 16 |
+| Azure/azure-rest-api-specs, `PostDeploymentWhatIfOnResourceGroup.json` 2025-04-01 (**an API example, not a recording**) | `9fa4a09` | 1 | 1 |
+| weekendclimber/BicepWhatIfReport, `report.json` (MIT; a test fixture holding real what-if output of someone's deployment) | `8d6691d` | 1 | 1 |
+
+GUIDs: the CLI cassettes are included as published (the recorder already zeroed them). In the other files every GUID is replaced by a numbered zero-pattern GUID (`00000000-0000-0000-0000-000000000001` and so on), the same GUID always mapping to the same value, because they held the recorders' real subscription IDs. Two other public repositories hold what-if output with a NIC (`AndrewConniff/HackBuilder`, `gaby27072001/certigo`); they have no license, so they are not copied here and not scored.
+
+Labels (`bench/recorded/labels.json`, written from the test code, the example and the docs page, not from rule output):
+
+- `real`: what a test or example changes on purpose and asserts. The CLI test deploys `Standard_LRS`, runs what-if with `Standard_GRS` and asserts the `sku.name` Modify; the PowerShell tests do the same for `accountType` and for a policy `if.equals` (`northeurope` to `westeurope`); the API example adds a tag.
+- `noise`: only with positive evidence. One line qualifies: `privateEndpointVNetPolicies` deleted on a virtual network, which the Microsoft Learn page (already the docs set's evidence) calls a default set during deployment.
+- everything else `unknown`. The repositories give no statement either way.
+
+| | recordings (CLI + PowerShell) | API example | third-party fixture | all recorded |
+|---|---|---|---|---|
+| real property lines hidden | **0 / 5** | 0 / 1 | n/a | **0 / 6** |
+| noise lines removed | n/a | n/a | 0 / 1 | 0 / 1 |
+| unknown lines removed (not scored) | 0 / 0 | 0 / 0 | 9 / 25 | 9 / 25 |
+| whole-resource real changes (Create, Delete, Unsupported) hidden | 0 / 22 | 0 / 1 | n/a | 0 / 23 |
+
+The 5 recorded real lines are 3 distinct changes (`sku.name` appears in two tests). The 25 unknown lines include 6 NoEffect lines, which `no-effect` removes by definition. Per-rule hits (lines removed): `no-effect` 6, `nic-undeclarable-props` 2 (`kind`, `allowPort25Out`), `nic-dynamic-private-ip` 1. Every other rule removed nothing here.
+
+Combined with the docs-based set above (17 real lines, 0 hidden), the overall real property-change count is 23 and 0 are hidden (docs 0 / 17, recorded 0 / 6). Noise: 2 / 7 removed overall (docs 2 / 6, recorded 0 / 1).
+
+**The Dynamic / Static condition on real JSON.** It ran once. The BicepWhatIfReport fixture has a Modify of `Microsoft.Network/networkInterfaces/sec-ubuntu-test-nic-001` with a `before` state, in which the one ip configuration has `privateIPAllocationMethod: Dynamic`, and the delta has `Delete properties.ipConfigurations.0.properties.privateIPAddress` (`10.168.1.4` to nothing). The `before` state was read, the sibling matched, and the line was dropped by `nic-dynamic-private-ip`; the same resource's `kind` and `allowPort25Out` Deletes were dropped by `nic-undeclarable-props`. So the path form (`ipConfigurations.0...`) and the `before` lookup work on a real response. What was **not** exercised: a Static NIC, or a deliberate edit of a Dynamic NIC's address, because no recording has one. No Azure CLI or PowerShell recording contains a network interface at all. This one Delete is `unknown`, so the run shows the condition fires on real input, not that dropping it was right.
+
+Limits:
+
+- Only 6 real property lines (3 distinct changes), all simple: a SKU, a policy value, a tag. The aim was 20 or more; the public test recordings do not contain more, because the tests change one property on purpose. None touches a property the rules name, so 0 hidden says only that the rules do not reach these properties. 23 real whole-resource lines are counted separately; they cannot be hidden, since the tool never drops a Create or Delete.
+- 25 of the 26 third-party lines are `unknown`; the 9 removed there were never checked against any intent, and all 9 come from rules whose evidence is an issue, not this deployment.
+- The API example is documentation, not a recording.
+- Recorded responses from the CLI test run on one account and API version; the real-world mix of resource types is far larger.
+- Deployment-stack what-if responses (12 in the CLI recordings) use a different schema and are not read. `potentialChanges` and `diagnostics` (present in the short-circuiting recording, where the policy `if.equals` change is a potential change) are not filtered, and the filtered JSON output does not carry them: a limit of the tool I found while reading these files, not changed here.
+- No Azure subscription was used. Everything is read from public files.
+
 ## Prior art
 
 - [ottijp/az-deployment-denoise](https://github.com/ottijp/az-deployment-denoise) (2024) does the same job: it reduces false positives in `az deployment what-if` output by filtering out unnecessary changes. Its README is one of the sources of the real-change set above. This tool adds evidence-cited rules, JSON and text input, CI exit codes and the measured benchmark.

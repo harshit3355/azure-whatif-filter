@@ -1,0 +1,121 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyAssignments/location-lock",
+    "name": "location-lock",
+    "properties": {
+     "policyDefinitionId": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyDefinitions/policy2",
+     "scope": "/subscriptions/00000000-0000-0000-0000-000000000001"
+    },
+    "type": "Microsoft.Authorization/policyAssignments"
+   },
+   "before": {
+    "apiVersion": "2016-12-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyAssignments/location-lock",
+    "name": "location-lock",
+    "properties": {
+     "policyDefinitionId": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyDefinitions/policy2",
+     "scope": "/subscriptions/00000000-0000-0000-0000-000000000001"
+    },
+    "type": "Microsoft.Authorization/policyAssignments"
+   },
+   "changeType": "NoChange",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyAssignments/location-lock"
+  },
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyDefinitions/policy2",
+    "name": "policy2",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "westeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "before": {
+    "apiVersion": "2016-12-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyDefinitions/policy2",
+    "name": "policy2",
+    "properties": {
+     "mode": "Indexed",
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "westeurope",
+     "before": "northeurope",
+     "path": "properties.policyRule.if.equals",
+     "propertyChangeType": "Modify"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/providers/Microsoft.Authorization/policyDefinitions/policy2"
+  },
+  {
+   "after": {
+    "apiVersion": "2019-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment",
+    "location": "westus",
+    "name": "ps_test_subscription_deployment",
+    "type": "Microsoft.Resources/resourceGroups"
+   },
+   "before": {
+    "apiVersion": "2019-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment",
+    "location": "westus",
+    "name": "ps_test_subscription_deployment",
+    "type": "Microsoft.Resources/resourceGroups"
+   },
+   "changeType": "NoChange",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment"
+  },
+  {
+   "after": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment/providers/Microsoft.Storage/storageAccounts/ps3132",
+    "location": "eastus",
+    "name": "ps3132",
+    "properties": {
+     "accountType": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "before": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment/providers/Microsoft.Storage/storageAccounts/ps3132",
+    "location": "eastus",
+    "name": "ps3132",
+    "properties": {
+     "accountType": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "NoChange",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps_test_subscription_deployment/providers/Microsoft.Storage/storageAccounts/ps3132"
+  }
+ ],
+ "status": "Succeeded"
+}

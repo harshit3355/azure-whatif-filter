@@ -1,0 +1,37 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps3523/providers/Microsoft.Storage/storageAccounts/ps5766",
+    "location": "eastus",
+    "name": "ps5766",
+    "properties": {
+     "accountType": "Standard_GRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "before": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps3523/providers/Microsoft.Storage/storageAccounts/ps5766",
+    "location": "eastus",
+    "name": "ps5766",
+    "properties": {
+     "accountType": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "Standard_GRS",
+     "before": "Standard_LRS",
+     "path": "properties.accountType",
+     "propertyChangeType": "Modify"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps3523/providers/Microsoft.Storage/storageAccounts/ps5766"
+  }
+ ],
+ "status": "Succeeded"
+}

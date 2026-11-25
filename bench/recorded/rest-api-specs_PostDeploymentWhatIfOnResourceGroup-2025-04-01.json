@@ -1,0 +1,47 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2018-11-30",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/my-resource-group/providers/Microsoft.ManagedIdentity/userAssignedIdentities/myExistingIdentity",
+    "location": "westus2",
+    "name": "myExistingIdentity",
+    "tags": {
+     "myNewTag": "my tag value"
+    },
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
+   },
+   "before": {
+    "apiVersion": "2018-11-30",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/my-resource-group/providers/Microsoft.ManagedIdentity/userAssignedIdentities/myExistingIdentity",
+    "location": "westus2",
+    "name": "myExistingIdentity",
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "my tag value",
+     "path": "tags.myNewTag",
+     "propertyChangeType": "Create"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/my-resource-group/providers/Microsoft.ManagedIdentity/userAssignedIdentities/myExistingIdentity"
+  },
+  {
+   "after": {
+    "apiVersion": "2018-11-30",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/my-resource-group/providers/Microsoft.ManagedIdentity/userAssignedIdentities/myNewIdentity",
+    "location": "eastus",
+    "name": "myNewIdentity",
+    "tags": {
+     "myOtherNewTag": "another new tag value"
+    },
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/my-resource-group/providers/Microsoft.ManagedIdentity/userAssignedIdentities/myNewIdentity"
+  }
+ ],
+ "status": "Succeeded"
+}

@@ -1,0 +1,21 @@
+{
+ "changes": [
+  {
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Management/managementGroups/myTestMG/providers/Microsoft.Authorization/policyAssignments/location-lock"
+  },
+  {
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Management/managementGroups/myTestMG/providers/Microsoft.Authorization/policyDefinitions/policy2"
+  },
+  {
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7306"
+  },
+  {
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps7306/providers/Microsoft.Storage/storageAccounts/ps3403"
+  }
+ ],
+ "status": "Succeeded"
+}

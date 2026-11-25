@@ -1,0 +1,67 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002/providers/Microsoft.Authorization/policyAssignments/location-lock",
+    "name": "location-lock",
+    "properties": {
+     "policyDefinitionId": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002/providers/Microsoft.Authorization/policyDefinitions/policy2",
+     "scope": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002"
+    },
+    "type": "Microsoft.Authorization/policyAssignments"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002/providers/Microsoft.Authorization/policyAssignments/location-lock"
+  },
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002/providers/Microsoft.Authorization/policyDefinitions/policy2",
+    "name": "policy2",
+    "properties": {
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Management/managementGroups/azure-cli-management000002/providers/Microsoft.Authorization/policyDefinitions/policy2"
+  },
+  {
+   "after": {
+    "apiVersion": "2018-05-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/azure-cli-sub-resource-group000003",
+    "location": "West US",
+    "name": "azure-cli-sub-resource-group000003",
+    "type": "Microsoft.Resources/resourceGroups"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/azure-cli-sub-resource-group000003"
+  },
+  {
+   "after": {
+    "apiVersion": "2015-06-15",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/azure-cli-sub-resource-group000003/providers/Microsoft.Storage/storageAccounts/armbuilddemo000004",
+    "location": "East US",
+    "name": "armbuilddemo000004",
+    "properties": {
+     "accountType": "Standard_LRS",
+     "supportsHttpsTrafficOnly": true
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/azure-cli-sub-resource-group000003/providers/Microsoft.Storage/storageAccounts/armbuilddemo000004"
+  }
+ ],
+ "status": "Succeeded"
+}

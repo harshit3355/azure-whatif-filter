@@ -1,0 +1,71 @@
+{
+ "changes": [
+  {
+   "after": {
+    "apiVersion": "2018-07-01",
+    "id": "/providers/Microsoft.Authorization/roleDefinitions/0cb07228-4614-4814-ac1a-c4e39793ce58",
+    "name": "0cb07228-4614-4814-ac1a-c4e39793ce58",
+    "properties": {
+     "assignableScopes": [
+      "/providers/Microsoft.Management/managementGroups/azure-cli-management-group000002"
+     ],
+     "description": "something",
+     "permissions": [
+      {
+       "actions": [
+        "Microsoft.Storage/*/read"
+       ]
+      }
+     ],
+     "roleName": "Tiano SDK Test Role",
+     "type": "CustomRole"
+    },
+    "type": "Microsoft.Authorization/roleDefinitions"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Authorization/roleDefinitions/0cb07228-4614-4814-ac1a-c4e39793ce58"
+  },
+  {
+   "after": {
+    "apiVersion": "2016-12-01",
+    "id": "/providers/Microsoft.Management/managementGroups/azure-cli-management-group000002/providers/Microsoft.Authorization/policyDefinitions/policy2",
+    "name": "policy2",
+    "properties": {
+     "policyRule": {
+      "if": {
+       "equals": "northeurope",
+       "field": "location"
+      },
+      "then": {
+       "effect": "deny"
+      }
+     },
+     "policyType": "Custom"
+    },
+    "type": "Microsoft.Authorization/policyDefinitions"
+   },
+   "changeType": "Create",
+   "resourceId": "/providers/Microsoft.Management/managementGroups/azure-cli-management-group000002/providers/Microsoft.Authorization/policyDefinitions/policy2"
+  },
+  {
+   "after": {
+    "apiVersion": "2019-07-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_tenant_level_deployment",
+    "location": "East US 2",
+    "name": "cli_tenant_level_deployment",
+    "type": "Microsoft.Resources/resourceGroups"
+   },
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_tenant_level_deployment"
+  }
+ ],
+ "diagnostics": [
+  {
+   "code": "NestedDeploymentSkippedFromInternalExpansion",
+   "level": "Warning",
+   "message": "When nested deployments are expanded, all its inner resources are retrieved for further validation. This process is performed in batch of: '10' at a time. Nested deployments exceeding this batch count are skipped from expansion.",
+   "target": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Resources/deployments/sub-nested"
+  }
+ ],
+ "status": "Succeeded"
+}

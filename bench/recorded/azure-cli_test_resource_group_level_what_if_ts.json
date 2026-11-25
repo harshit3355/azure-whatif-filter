@@ -1,0 +1,97 @@
+{
+ "changes": [
+  {
+   "after": {
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002",
+    "location": "westus",
+    "name": "cli-test-deploy-what-if-rg-deploy000002",
+    "type": "Microsoft.Resources/templateSpecs"
+   },
+   "before": {
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002",
+    "location": "westus",
+    "name": "cli-test-deploy-what-if-rg-deploy000002",
+    "type": "Microsoft.Resources/templateSpecs"
+   },
+   "changeType": "Ignore",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002"
+  },
+  {
+   "after": {
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002/versions/1.0",
+    "location": "westus",
+    "name": "cli-test-deploy-what-if-rg-deploy000002/1.0",
+    "type": "Microsoft.Resources/templateSpecs/versions"
+   },
+   "before": {
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002/versions/1.0",
+    "location": "westus",
+    "name": "cli-test-deploy-what-if-rg-deploy000002/1.0",
+    "type": "Microsoft.Resources/templateSpecs/versions"
+   },
+   "changeType": "Ignore",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Resources/templateSpecs/cli-test-deploy-what-if-rg-deploy000002/versions/1.0"
+  },
+  {
+   "after": {
+    "apiVersion": "2019-04-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Storage/storageAccounts/storedi44hj3omvvmm",
+    "kind": "StorageV2",
+    "location": "westus",
+    "name": "storedi44hj3omvvmm",
+    "properties": {
+     "accessTier": "Hot",
+     "allowBlobPublicAccess": false,
+     "encryption": {
+      "keySource": "Microsoft.Storage"
+     },
+     "minimumTlsVersion": "TLS1_0",
+     "networkAcls": {
+      "bypass": "AzureServices",
+      "defaultAction": "Allow"
+     },
+     "supportsHttpsTrafficOnly": true
+    },
+    "sku": {
+     "name": "Standard_GRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "before": {
+    "apiVersion": "2019-04-01",
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Storage/storageAccounts/storedi44hj3omvvmm",
+    "kind": "StorageV2",
+    "location": "westus",
+    "name": "storedi44hj3omvvmm",
+    "properties": {
+     "accessTier": "Hot",
+     "allowBlobPublicAccess": false,
+     "encryption": {
+      "keySource": "Microsoft.Storage"
+     },
+     "minimumTlsVersion": "TLS1_0",
+     "networkAcls": {
+      "bypass": "AzureServices",
+      "defaultAction": "Allow"
+     },
+     "supportsHttpsTrafficOnly": true
+    },
+    "sku": {
+     "name": "Standard_LRS"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+   },
+   "changeType": "Modify",
+   "delta": [
+    {
+     "after": "Standard_GRS",
+     "before": "Standard_LRS",
+     "path": "sku.name",
+     "propertyChangeType": "Modify"
+    }
+   ],
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/cli_test_deployment_what_if_template_specs000001/providers/Microsoft.Storage/storageAccounts/storedi44hj3omvvmm"
+  }
+ ],
+ "status": "Succeeded"
+}

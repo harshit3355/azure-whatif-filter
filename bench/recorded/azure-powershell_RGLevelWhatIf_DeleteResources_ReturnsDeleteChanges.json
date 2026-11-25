@@ -1,0 +1,9 @@
+{
+ "changes": [
+  {
+   "changeType": "Delete",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps8347/providers/Microsoft.Storage/storageAccounts/ps892"
+  }
+ ],
+ "status": "Succeeded"
+}

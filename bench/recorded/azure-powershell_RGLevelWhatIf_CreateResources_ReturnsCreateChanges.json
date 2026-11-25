@@ -1,0 +1,9 @@
+{
+ "changes": [
+  {
+   "changeType": "Create",
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/ps4296/providers/Microsoft.Storage/storageAccounts/ps451"
+  }
+ ],
+ "status": "Succeeded"
+}

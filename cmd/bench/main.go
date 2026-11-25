@@ -75,7 +75,12 @@ func main() {
 	which := flag.String("split", "heldout", "design, heldout or all")
 	out := flag.String("out", "", "write the report here (default: stdout only)")
 	dump := flag.Bool("dump", false, "print every parsed property change and exit")
+	recorded := flag.String("recorded", "", "directory of recorded what-if JSON (bench/recorded); scores those instead of the issue corpus, with -labels pointing at its labels.json")
 	flag.Parse()
+	if *recorded != "" {
+		runRecorded(*recorded, *labels, *rulesFile, *dump, *out)
+		return
+	}
 
 	set, err := rules.Load(*rulesFile)
 	check(err)

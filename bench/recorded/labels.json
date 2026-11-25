@@ -1,0 +1,115 @@
+{
+ "note": "Labels written from the tests, the example and the docs page, not from rule output. 'real' = what the test or example changes on purpose. 'noise' only with positive evidence. Everything else is unknown. Resource-level labels: see resource_level_real.",
+ "files": {
+  "azure-cli_test_resource_group_level_what_if.json": {
+   "set": "recordings",
+   "props": [
+    {
+     "resource": "storageAccounts",
+     "path": "sku.name",
+     "label": "real",
+     "evidence": "test_resource_group_level_what_if deploys Standard_LRS, then what-if with parameters set to Standard_GRS, and asserts this Modify (before Standard_LRS, after Standard_GRS): https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+    }
+   ]
+  },
+  "azure-cli_test_resource_group_level_what_if_ts.json": {
+   "set": "recordings",
+   "props": [
+    {
+     "resource": "storageAccounts",
+     "path": "sku.name",
+     "label": "real",
+     "evidence": "test_resource_group_level_what_if_ts deploys Standard_LRS, then what-if with parameters set to Standard_GRS, and asserts this Modify (before Standard_LRS, after Standard_GRS): https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+    }
+   ]
+  },
+  "azure-cli_test_subscription_level_what_if.json": {
+   "set": "recordings",
+   "props": [
+    {
+     "resource": "policyDefinitions",
+     "path": "properties.policyRule.if.equals",
+     "label": "real",
+     "evidence": "the test deploys the policy with northeurope and runs what-if with westeurope, and asserts this Modify: https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+    }
+   ]
+  },
+  "azure-cli_test_subscription_level_what_if_with_short_circuiting.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts changes[0].changeType == Unsupported: https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+  },
+  "azure-cli_test_management_group_level_what_if.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts four Create changes: https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+  },
+  "azure-cli_test_tenant_level_what_if.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts three Create changes: https://github.com/Azure/azure-cli/blob/eb893a4d4bcc98cd156e451234bc7ffe3bf4bd84/src/azure-cli/azure/cli/command_modules/resource/tests/latest/test_resource.py"
+  },
+  "azure-powershell_RGLevelWhatIf_ModifyResources_ReturnsModifyChanges.json": {
+   "set": "recordings",
+   "props": [
+    {
+     "resource": "storageAccounts",
+     "path": "properties.accountType",
+     "label": "real",
+     "evidence": "Test-WhatIfModifyResourcesAtResourceGroupScope deploys Standard_LRS, then what-if with Standard_GRS, and asserts this Modify: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+    }
+   ]
+  },
+  "azure-powershell_SubLevelWhatIf_ModifyResources_ReturnsModifyChanges.json": {
+   "set": "recordings",
+   "props": [
+    {
+     "resource": "policy2",
+     "path": "properties.policyRule.if.equals",
+     "label": "real",
+     "evidence": "Test-WhatIfModifyResourcesAtSubscriptionScope passes policyLocation westeurope over a deployed northeurope and asserts this Modify: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+    }
+   ]
+  },
+  "azure-powershell_MGLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts Create for these changes: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+  },
+  "azure-powershell_RGLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts Create for these changes: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+  },
+  "azure-powershell_SubLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts Create for these changes: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+  },
+  "azure-powershell_TenantLevelWhatIf_CreateResources_ReturnsCreateChanges.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts Create for these changes: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+  },
+  "azure-powershell_RGLevelWhatIf_DeleteResources_ReturnsDeleteChanges.json": {
+   "set": "recordings",
+   "resource_level_real": "the test asserts Delete for these changes: https://github.com/Azure/azure-powershell/blob/050dbd9bce4429e12970cacc58997214e1712510/src/Resources/Resources.Test/ScenarioTests/DeploymentWhatIfTests.ps1"
+  },
+  "rest-api-specs_PostDeploymentWhatIfOnResourceGroup-2025-04-01.json": {
+   "set": "example",
+   "props": [
+    {
+     "resource": "myExistingIdentity",
+     "path": "tags.myNewTag",
+     "label": "real",
+     "evidence": "API example (not a live recording): the example's purpose is to show a new tag myNewTag added to an existing identity"
+    }
+   ],
+   "resource_level_real": "the example shows a new identity being created"
+  },
+  "weekendclimber-BicepWhatIfReport_report.json": {
+   "set": "third-party",
+   "props": [
+    {
+     "resource": "virtualNetworks/sec-test-vnet-001",
+     "path": "properties.privateEndpointVNetPolicies",
+     "label": "noise",
+     "evidence": "Microsoft Learn (deploy-what-if page): properties listed as deleted that are not in the file but are set as defaults during deployment are noise; same evidence as the docs set"
+    }
+   ]
+  }
+ }
+}
