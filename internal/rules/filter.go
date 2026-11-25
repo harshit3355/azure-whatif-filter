@@ -1,6 +1,7 @@
 package rules
 
 import (
+	"encoding/json"
 	"fmt"
 	"strings"
 
@@ -22,6 +23,11 @@ type Report struct {
 	Resources []ResourceReport
 	// Real is true when at least one real change remains.
 	Real bool
+	// Potential counts the potentialChanges entries, which are kept unfiltered and
+	// make Real true: what-if could not say whether they change anything.
+	Potential int
+	// Diagnostics are the diagnostics entries, kept as they are.
+	Diagnostics []Diagnostic
 }
 
 // isReal lists the change types that count as a real change. Deploy and
@@ -72,6 +78,13 @@ func Filter(in *whatif.Result, s *Set) *Report {
 		out.Changes[i] = c
 		rep.Resources = append(rep.Resources, rr)
 	}
+	rep.Potential = arrayLen(in.Extra["potentialChanges"])
+	if rep.Potential > 0 {
+		rep.Real = true
+	}
+	if raw := in.Extra["diagnostics"]; raw != nil {
+		_ = json.Unmarshal(raw, &rep.Diagnostics)
+	}
 	return rep
 }
 
@@ -89,6 +102,15 @@ func (rep *Report) Markdown() string {
 	fmt.Fprintf(&b, "%d resource(s) with real changes, %d property change(s) dropped as noise.\n", real, dropped)
 	if !rep.Real {
 		b.WriteString("\nNo real change remains.\n")
+	}
+	if rep.Potential > 0 {
+		fmt.Fprintf(&b, "\n%d potential change(s) (what-if could not decide): kept unfiltered in the JSON and counted as real.\n", rep.Potential)
+	}
+	if len(rep.Diagnostics) > 0 {
+		b.WriteString("\nDiagnostics:\n\n")
+		for _, d := range rep.Diagnostics {
+			fmt.Fprintf(&b, "- %s %s: %s (%s)\n", d.Level, d.Code, d.Message, d.Target)
+		}
 	}
 	for _, r := range rep.Resources {
 		if !isReal(r.Final) && len(r.Dropped) == 0 {
@@ -112,4 +134,20 @@ func (rep *Report) Markdown() string {
 		}
 	}
 	return b.String()
+}
+
+// Diagnostic is one entry of the what-if diagnostics array.
+type Diagnostic struct {
+	Code    string `json:"code"`
+	Message string `json:"message"`
+	Level   string `json:"level"`
+	Target  string `json:"target"`
+}
+
+func arrayLen(raw json.RawMessage) int {
+	var a []json.RawMessage
+	if json.Unmarshal(raw, &a) != nil {
+		return 0
+	}
+	return len(a)
 }

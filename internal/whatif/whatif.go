@@ -13,29 +13,32 @@ import (
 // Result is the WhatIfOperationResult printed by
 // `az deployment ... what-if --no-pretty-print`.
 type Result struct {
-	Status  string          `json:"status,omitempty"`
-	Changes []Change        `json:"changes"`
-	Error   json.RawMessage `json:"error,omitempty"`
+	Status  string                     `json:"status,omitempty"`
+	Changes []Change                   `json:"changes"`
+	Error   json.RawMessage            `json:"error,omitempty"`
+	Extra   map[string]json.RawMessage `json:"-"` // fields not modelled above (potentialChanges, diagnostics, ...), kept verbatim
 }
 
 // Change is what-if's verdict for one resource.
 type Change struct {
-	ResourceID        string          `json:"resourceId"`
-	ChangeType        string          `json:"changeType"`
-	UnsupportedReason string          `json:"unsupportedReason,omitempty"`
-	Before            json.RawMessage `json:"before,omitempty"`
-	After             json.RawMessage `json:"after,omitempty"`
-	Delta             []Delta         `json:"delta,omitempty"`
+	ResourceID        string                     `json:"resourceId"`
+	ChangeType        string                     `json:"changeType"`
+	UnsupportedReason string                     `json:"unsupportedReason,omitempty"`
+	Before            json.RawMessage            `json:"before,omitempty"`
+	After             json.RawMessage            `json:"after,omitempty"`
+	Delta             []Delta                    `json:"delta,omitempty"`
+	Extra             map[string]json.RawMessage `json:"-"`
 }
 
 // Delta is one property change. Children refine it (array elements, nested
 // properties); their paths are relative to the parent.
 type Delta struct {
-	Path               string          `json:"path"`
-	PropertyChangeType string          `json:"propertyChangeType"`
-	Before             json.RawMessage `json:"before,omitempty"`
-	After              json.RawMessage `json:"after,omitempty"`
-	Children           []Delta         `json:"children,omitempty"`
+	Path               string                     `json:"path"`
+	PropertyChangeType string                     `json:"propertyChangeType"`
+	Before             json.RawMessage            `json:"before,omitempty"`
+	After              json.RawMessage            `json:"after,omitempty"`
+	Children           []Delta                    `json:"children,omitempty"`
+	Extra              map[string]json.RawMessage `json:"-"`
 }
 
 // Parse reads one what-if result.

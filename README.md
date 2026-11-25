@@ -59,6 +59,14 @@ A resource type and a property name are not evidence: a deliberate edit of the s
 
 Rules removed after the frozen run (see Benchmark): `read-only-server-values`, generic `case-insensitive-equal`, `subnet-private-endpoint-network-policies`, `workbook-time-modified`, and `cors` / `use32BitWorkerProcess` from `web-site-config-defaults`. Array order is not ignored anywhere except the container app probes above: reordered `dnsServers` or similar stays a change.
 
+## What the output keeps
+
+The filtered JSON is the input with only the noise deltas removed. Every other key survives unchanged, at the top level and on each change and delta, including keys the tool does not know (`diagnostics`, `potentialChanges`, `deploymentId`, ...). Key order within an object is alphabetical.
+
+- `potentialChanges` are kept as they are and are not filtered. What-if could not decide whether they change anything, so any entry counts as a real change: exit code 2, and the summary says how many there are. (Earlier versions dropped them from the output and did not count them.)
+- `diagnostics` are kept as they are and listed in the Markdown summary.
+- This note postdates the frozen benchmark run below; its Limits line about dropped fields describes the tool at that commit.
+
 ## Build and test
 
 ```sh
