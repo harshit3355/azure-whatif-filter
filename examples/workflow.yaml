@@ -1,0 +1,34 @@
+# Example only: run what-if on a pull request and show only the real changes.
+# Exit code 2 means real changes remain; the step is allowed to fail so the
+# summary still shows up, and the next step turns that into a clear message.
+name: what-if
+on: pull_request
+
+permissions:
+  id-token: write   # GitHub OIDC login to Azure
+  contents: read
+
+jobs:
+  what-if:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Build the filter
+        run: go install github.com/harshit3355/azure-whatif-filter@latest
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - name: What-if, noise removed
+        id: whatif
+        continue-on-error: true
+        run: |
+          az deployment group what-if -g my-rg -f main.bicep --no-pretty-print \
+            | azure-whatif-filter -summary "$GITHUB_STEP_SUMMARY" -json filtered.json
+      - name: Fail on real changes
+        if: steps.whatif.outcome == 'failure'
+        run: echo "what-if found real changes, see the job summary" && exit 1
