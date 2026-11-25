@@ -49,7 +49,7 @@ func Filter(in *whatif.Result, s *Set) *Report {
 		if orig == "Modify" && len(c.Delta) > 0 {
 			rt := whatif.ResourceType(c.ResourceID)
 			c.Delta = whatif.Prune(c.Delta, "", func(p string, d whatif.Delta) string {
-				if r := s.Find(rt, p, d); r != nil {
+				if r := s.Find(rt, p, d, c.Before); r != nil {
 					return r.ID
 				}
 				return ""

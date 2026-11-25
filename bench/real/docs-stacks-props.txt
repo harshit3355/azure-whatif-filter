@@ -1,0 +1,10 @@
+# Deployment stacks what-if page, property changes
+# source: https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deployment-stacks-what-if.md
+
+Azure
+  ~ /subscriptions/<subscription-id>/resourceGroups/demo-rg/providers/Microsoft.Storage/storageAccounts/examplestorage [2023-01-01]
+    ~ Management Status: "notManaged" => "managed"
+    = Deny Status: "none"
+    ~ sku.name: "Standard_LRS" => "Standard_GRS"
+    - tags.myTag: "myValue"
+    + tags.env: "demo"

@@ -1,0 +1,21 @@
+{
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/networkInterfaces/nic1",
+   "changeType": "Modify",
+   "delta": [
+    {
+     "path": "kind",
+     "propertyChangeType": "Delete",
+     "before": "Regular"
+    },
+    {
+     "path": "properties.allowPort25Out",
+     "propertyChangeType": "Delete",
+     "before": true
+    }
+   ]
+  }
+ ]
+}

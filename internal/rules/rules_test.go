@@ -95,7 +95,7 @@ func TestMixedKeepsRealChanges(t *testing.T) {
 		t.Fatal("input was modified")
 	}
 	md := rep.Markdown()
-	for _, want := range []string{"nic-server-defaults", "properties.dnsSettings.dnsServers", "firewall-policy-size", "case-insensitive-equal", "Kept (real)"} {
+	for _, want := range []string{"nic-undeclarable-props", "properties.dnsSettings.dnsServers", "firewall-policy-size", "workbook-source-id-case", "Kept (real)"} {
 		if !strings.Contains(md, want) {
 			t.Errorf("markdown lacks %q:\n%s", want, md)
 		}
@@ -190,7 +190,8 @@ func TestUnderscoreArrayIndex(t *testing.T) {
 		if p == "[0]" {
 			full = "properties.ipConfigurations[0].properties.privateIPAddress"
 		}
-		if s.Find("Microsoft.Network/networkInterfaces", full, d) == nil {
+		before := []byte(`{"properties":{"ipConfigurations":[{"properties":{"privateIPAllocationMethod":"Dynamic"}}]}}`)
+		if s.Find("Microsoft.Network/networkInterfaces", full, d, before) == nil {
 			t.Errorf("no match for %s", full)
 		}
 	}

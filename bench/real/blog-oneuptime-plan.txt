@@ -1,0 +1,20 @@
+# OneUptime blog, what-if example
+# source: https://github.com/OneUptime/blog/blob/master/posts/2026-02-16-how-to-use-bicep-what-if-deployments-to-preview-azure-infrastructure-changes/README.md
+
+Resource and property changes are indicated with these symbols:
+  + Create
+  ~ Modify
+  - Delete
+  = NoChange
+
+The deployment will update the following scope:
+
+Scope: /subscriptions/xxx/resourceGroups/rg-app-prod
+
+  ~ Microsoft.Web/serverfarms/plan-prod [2023-12-01]
+    ~ properties.sku.name: "S1" => "P1v3"
+    ~ properties.sku.capacity: 2 => 5
+
+  + Microsoft.Storage/storageAccounts/stlogsprod001 [2023-05-01]
+
+  = Microsoft.Web/sites/app-prod [2023-12-01]

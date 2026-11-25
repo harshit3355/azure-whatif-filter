@@ -39,7 +39,7 @@ func TestMixedExitsTwoAndKeepsRealChanges(t *testing.T) {
 	if len(res.Changes) != 5 || res.Changes[0].ChangeType != "Create" || res.Changes[1].ChangeType != "Delete" || len(res.Changes[2].Delta) != 2 {
 		t.Fatalf("unexpected output: %s", out)
 	}
-	if !strings.Contains(sum, "nic-server-defaults") {
+	if !strings.Contains(sum, "nic-undeclarable-props") {
 		t.Fatalf("summary: %s", sum)
 	}
 }

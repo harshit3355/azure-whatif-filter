@@ -1,36 +1,26 @@
 {
-  "status": "Succeeded",
-  "changes": [
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Web/sites/n0",
+   "changeType": "Modify",
+   "delta": [
     {
-      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Web/sites/n0",
-      "changeType": "Modify",
-      "delta": [
-        {
-          "path": "properties.siteConfig.localMySqlEnabled",
-          "propertyChangeType": "Create",
-          "after": "x"
-        },
-        {
-          "path": "properties.siteConfig.netFrameworkVersion",
-          "propertyChangeType": "Create",
-          "after": "x"
-        },
-        {
-          "path": "properties.siteConfig.http20Enabled",
-          "propertyChangeType": "Create",
-          "after": "x"
-        },
-        {
-          "path": "properties.siteConfig.cors",
-          "propertyChangeType": "Create",
-          "after": "x"
-        },
-        {
-          "path": "properties.siteConfig.use32BitWorkerProcess",
-          "propertyChangeType": "Create",
-          "after": "x"
-        }
-      ]
+     "path": "properties.siteConfig.localMySqlEnabled",
+     "propertyChangeType": "Create",
+     "after": false
+    },
+    {
+     "path": "properties.siteConfig.netFrameworkVersion",
+     "propertyChangeType": "Create",
+     "after": "v4.6"
+    },
+    {
+     "path": "properties.siteConfig.http20Enabled",
+     "propertyChangeType": "Create",
+     "after": true
     }
-  ]
+   ]
+  }
+ ]
 }

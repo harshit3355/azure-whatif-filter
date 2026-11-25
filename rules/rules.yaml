@@ -1,18 +1,37 @@
-# Noise rules. The first matching rule wins, so specific rules come first.
-# A rule with a condition is generic; a rule without one is specific and
-# matches on resource_type, paths and change_types alone.
-# paths: "**" = any number of segments, "#" = array index, "*" inside a
-# segment is a glob. Matching ignores case.
+# Noise rules. The first matching rule wins.
+# Every rule names a resource type (except no-effect, which what-if marks
+# itself), paths, the change types it applies to, a source issue and the
+# evidence from that issue that the line is noise. A resource type and a
+# property name alone are not evidence: a deliberate edit of the same property
+# looks the same, so a rule must rest on one of
+#   - the maintainer or reporter saying the property is read-only or cannot be
+#     declared in a template (then a Delete of it cannot be an edit),
+#   - `values`: the exact value seen on an unchanged template in the issue,
+#   - `sibling`: a value next to the property in the resource's before state
+#     (JSON input only; pretty text has no before state, so the line is kept).
+# paths: "#" = array index, "*" inside a segment is a glob. Matching ignores case.
 rules:
-  - id: nic-server-defaults
-    description: Network interface properties the service fills in that the template never sets (kind, allowPort25Out, the assigned private IP address).
+  - id: nic-undeclarable-props
+    description: kind and allowPort25Out on a network interface, which the template type does not declare.
     resource_type: Microsoft.Network/networkInterfaces
     paths:
       - kind
       - properties.allowPort25Out
-      - properties.ipConfigurations.#.properties.privateIPAddress
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/369
+    evidence: 'Maintainer comment on #369: kind raises BCP187 (not in the type definition) and allowPort25Out raises BCP037, so a template cannot set either.'
+
+  - id: nic-dynamic-private-ip
+    description: The assigned private IP address of an ip configuration whose allocation method is Dynamic in the before state.
+    resource_type: Microsoft.Network/networkInterfaces
+    paths:
+      - properties.ipConfigurations.#.properties.privateIPAddress
+    change_types: [Delete]
+    sibling:
+      name: privateIPAllocationMethod
+      equals: Dynamic
+    source: https://github.com/Azure/arm-template-whatif/issues/369
+    evidence: 'Reporter and maintainer on #369: with privateIPAllocationMethod Dynamic the platform assigns the address, so the template should not set it. With Static, or with no before state, the line is kept (the explicit address in #208 was removed on purpose).'
 
   - id: firewall-policy-size
     description: properties.size on a firewall policy is a server-reported size, not a setting.
@@ -21,15 +40,17 @@ rules:
       - properties.size
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/367
+    evidence: 'Maintainer comment on #367: BCP073, the property size is read-only; the reporter also points to it in the REST GET response.'
 
   - id: rcg-size-ipv6rule
-    description: properties.size and the per-rule ipv6Rule flag on a firewall policy rule collection group are not settable properties.
+    description: properties.size and the per-rule ipv6Rule flag on a firewall policy rule collection group are not settable.
     resource_type: Microsoft.Network/firewallPolicies/ruleCollectionGroups
     paths:
       - properties.size
       - properties.ruleCollections.#.rules.#.ipv6Rule
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/368
+    evidence: 'Maintainer comment on #368: size is read-only (BCP073) and ipv6Rule is not a member of the NetworkRule type (BCP037).'
 
   - id: pe-dns-zone-group-server-values
     description: etag, id and provisioningState inside privateDnsZoneConfigs of a private endpoint DNS zone group.
@@ -40,6 +61,7 @@ rules:
       - properties.privateDnsZoneConfigs.#.properties.provisioningState
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/363
+    evidence: 'Maintainer comment on #363: all three are rejected by the template type (BCP037) and are server-returned metadata, so there is no template-side fix.'
 
   - id: private-link-scope-scopeid
     description: properties.scopeId on an Azure Monitor private link scope is a server-generated GUID.
@@ -48,6 +70,7 @@ rules:
       - properties.scopeId
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/364
+    evidence: 'Maintainer comment on #364: scopeId raises BCP037 and is a service-generated GUID, so a template cannot declare it.'
 
   - id: disk-last-ownership-update-time
     description: properties.LastOwnershipUpdateTime on a managed disk is a server-set timestamp.
@@ -56,6 +79,7 @@ rules:
       - properties.LastOwnershipUpdateTime
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/365
+    evidence: 'Maintainer comment on #365: BCP073, the property LastOwnershipUpdateTime is read-only.'
 
   - id: solution-creation-time
     description: properties.creationTime on an Operations Management solution is a server-set timestamp.
@@ -64,97 +88,98 @@ rules:
       - properties.creationTime
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/366
+    evidence: 'Maintainer comment on #366: creationTime raises BCP037 and is a timestamp the service stamps at creation.'
 
   - id: web-site-config-defaults
-    description: App Service site config defaults that what-if reports as added although the template did not change (reported in four design issues 80, 131, 158 and 215).
+    description: App Service siteConfig defaults reported as added on an unchanged template, dropped only with the values seen there.
     resource_type: Microsoft.Web/sites
     paths:
       - properties.siteConfig.localMySqlEnabled
       - properties.siteConfig.netFrameworkVersion
       - properties.siteConfig.http20Enabled
-      - properties.siteConfig.cors
-      - properties.siteConfig.use32BitWorkerProcess
     change_types: [Create]
+    values:
+      properties.siteConfig.localMySqlEnabled: false
+      properties.siteConfig.netFrameworkVersion: v4.6
+      properties.siteConfig.http20Enabled: true
     source: https://github.com/Azure/arm-template-whatif/issues/158
-
-  - id: subnet-private-endpoint-network-policies
-    description: privateEndpointNetworkPolicies on a subnet reported as modified when it did not change.
-    resource_type: Microsoft.Network/virtualNetworks
-    paths:
-      - properties.subnets.#.properties.privateEndpointNetworkPolicies
-    change_types: [Modify]
-    source: https://github.com/Azure/arm-template-whatif/issues/394
+    evidence: 'Reporters of #158 and #131 redeployed an unchanged template and saw exactly these values added; maintainer on #158 calls all three provider-applied defaults. A different value is a real edit and is kept. cors and use32BitWorkerProcess were removed: no maintainer statement.'
 
   - id: connection-packet-capture-state
-    description: packetCaptureDiagnosticState is server-populated and reported as deleted.
+    description: packetCaptureDiagnosticState "None" reported as deleted on an unchanged connection.
     resource_type: Microsoft.Network/connections
     paths:
       - properties.packetCaptureDiagnosticState
     change_types: [Delete]
+    values:
+      properties.packetCaptureDiagnosticState: None
     source: https://github.com/Azure/arm-template-whatif/issues/117
+    evidence: 'Reporter of #117 got the Delete of "None" with no template change; maintainer replied that the fix should be deployed. Any other value is kept.'
 
-  - id: insights-component-defaults
-    description: Application Insights Flow_Type and Request_Source reported as added on every run.
+  - id: insights-component-flow-request-defaults
+    description: Application Insights Flow_Type and Request_Source reported as added on every run, with the values seen there.
     resource_type: Microsoft.Insights/components
     paths:
       - properties.Flow_Type
       - properties.Request_Source
     change_types: [Create]
+    values:
+      properties.Flow_Type: Bluefield
+      properties.Request_Source: rest
     source: https://github.com/Azure/arm-template-whatif/issues/248
+    evidence: 'Reporter of #248 saw these two values added with an unchanged template; maintainer says the service populates them when the component is created. Other values are kept.'
 
   - id: proactive-detection-rule-definitions
-    description: Server-filled rule definitions reported as deleted.
+    description: Catalogue metadata the provider returns for a built-in smart detection rule.
     resource_type: Microsoft.Insights/components/proactiveDetectionConfigs
     paths:
       - properties.ruleDefinitions
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/193
-
-  - id: workbook-time-modified
-    description: timeModified is a server-set timestamp.
-    resource_type: Microsoft.Insights/workbooks
-    paths:
-      - properties.timeModified
-    change_types: [Delete]
-    source: https://github.com/Azure/arm-template-whatif/issues/57
+    evidence: 'Maintainer comment on #193: ruleDefinitions holds provider catalogue metadata that a template cannot set or change.'
 
   - id: automation-registration-url
-    description: RegistrationUrl is a read-only value.
+    description: properties.RegistrationUrl on an automation account is a read-only value.
     resource_type: Microsoft.Automation/automationAccounts
     paths:
       - properties.RegistrationUrl
     change_types: [Delete]
-    source: https://github.com/Azure/arm-template-whatif/issues/104
+    source: https://github.com/Azure/arm-template-whatif/issues/92
+    evidence: 'Reporter of #92 lists the automation account registration URL as a "Read only value"; #104 shows the same Delete.'
+
+  - id: policy-parameter-type-case
+    description: Policy definition parameter type reported as changed only in letter case (String => string).
+    resource_type: Microsoft.Authorization/policyDefinitions
+    paths:
+      - properties.parameters.*.type
+    change_types: [Modify]
+    condition: case-insensitive-equal
+    source: https://github.com/Azure/arm-template-whatif/issues/69
+    evidence: 'Maintainer on #69: "we need to mark these as case-insensitive" for Array => array and String => string. A different type (String => Integer) is kept.'
+
+  - id: workbook-source-id-case
+    description: Workbook properties.sourceId reported as changed only in letter case ("azure monitor" => "Azure Monitor").
+    resource_type: Microsoft.Insights/workbooks
+    paths:
+      - properties.sourceId
+    change_types: [Modify]
+    condition: case-insensitive-equal
+    source: https://github.com/Azure/arm-template-whatif/issues/57
+    evidence: 'Reporter of #57 calls the sourceId case change clearly what-if noise; maintainer confirmed the fix. A different value is kept.'
+
+  - id: containerapp-probes-reorder
+    description: Container app probes returned in another order than submitted.
+    resource_type: Microsoft.App/containerApps
+    paths:
+      - properties.template.containers.#.probes
+    change_types: [Modify, Array]
+    condition: same-set
+    source: https://github.com/Azure/arm-template-whatif/issues/425
+    evidence: 'Maintainer comment on #425: the probes are the same three rotated, and the service does not guarantee the order it returns them in. Only this array; element order matters for other arrays.'
 
   - id: no-effect
     description: What-if itself marks the property as having no effect on the deployment.
     condition: no-effect
     change_types: [NoEffect]
-    source: https://github.com/Azure/arm-template-whatif/issues/394
-
-  - id: read-only-server-values
-    description: Deletion of server-populated properties (provisioningState, resourceGuid, etag, and the id of an array element) that a template never sets.
-    condition: read-only
-    paths:
-      - "**.provisioningState"
-      - "**.resourceGuid"
-      - "**.etag"
-      - "**.#.id"
-    change_types: [Delete]
-    source: https://github.com/Azure/arm-template-whatif/issues/363
-
-  - id: same-set
-    description: An array whose elements are the same before and after, only in another order.
-    condition: same-set
-    change_types: [Modify, Array]
-    source: https://github.com/Azure/arm-template-whatif/issues/425
-
-  - id: case-insensitive-equal
-    description: Location and resource ID values that differ only in letter case. Limited to location and id-like properties.
-    condition: case-insensitive-equal
-    paths:
-      - "**.location"
-      - "**.id"
-      - "**.*Id"
-    change_types: [Modify]
-    source: https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-what-if
+    source: https://github.com/Azure/arm-template-whatif/issues/215
+    evidence: 'Maintainer on #215: any property with an x is NoEffect, meaning it can be removed from the template.'

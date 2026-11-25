@@ -1,0 +1,17 @@
+{
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Insights/workbooks/w1",
+   "changeType": "Modify",
+   "delta": [
+    {
+     "path": "properties.sourceId",
+     "propertyChangeType": "Modify",
+     "before": "azure monitor",
+     "after": "Azure Monitor"
+    }
+   ]
+  }
+ ]
+}

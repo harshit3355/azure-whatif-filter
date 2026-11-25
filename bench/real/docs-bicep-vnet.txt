@@ -1,0 +1,34 @@
+# Bicep deploy-what-if page, "Confirm deletion" output
+# source: https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deploy-what-if.md
+
+Resource and property changes are indicated with these symbols:
+  - Delete
+  + Create
+  ~ Modify
+
+The deployment will update the following scope:
+
+Scope: /subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/ExampleGroup
+
+  ~ Microsoft.Network/virtualNetworks/vnet-001 [2024-07-01]
+    - properties.privateEndpointVNetPolicies: "Disabled"
+    - tags.Owner:                             "Team A"
+    + properties.enableVmProtection:          false
+    ~ properties.addressSpace.addressPrefixes: [
+      - 0: "10.0.0.0/16"
+      + 0: "10.0.0.0/15"
+      ]
+    ~ properties.subnets: [
+      - 0:
+
+          name:                                         "subnet001"
+          properties.addressPrefix:                     "10.0.0.0/24"
+          properties.defaultOutboundAccess:             false
+          properties.privateEndpointNetworkPolicies:    "Disabled"
+          properties.privateLinkServiceNetworkPolicies: "Enabled"
+
+      ]
+
+Resource changes: 1 to modify.
+
+Are you sure you want to execute the deployment? (y/n):

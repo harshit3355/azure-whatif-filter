@@ -1,0 +1,41 @@
+{
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/networkInterfaces/nic1",
+   "changeType": "Modify",
+   "delta": [
+    {
+     "path": "properties.ipConfigurations",
+     "propertyChangeType": "Array",
+     "children": [
+      {
+       "path": "0",
+       "propertyChangeType": "Modify",
+       "children": [
+        {
+         "path": "properties.privateIPAddress",
+         "propertyChangeType": "Delete",
+         "before": "10.0.0.77"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "before": {
+    "properties": {
+     "ipConfigurations": [
+      {
+       "name": "ipconfig1",
+       "properties": {
+        "privateIPAllocationMethod": "Dynamic",
+        "privateIPAddress": "10.0.0.77"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

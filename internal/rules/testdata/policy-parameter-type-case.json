@@ -1,0 +1,23 @@
+{
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Authorization/policyDefinitions/p1",
+   "changeType": "Modify",
+   "delta": [
+    {
+     "path": "properties.parameters.vaultName.type",
+     "propertyChangeType": "Modify",
+     "before": "String",
+     "after": "string"
+    },
+    {
+     "path": "properties.parameters.imageSkus.type",
+     "propertyChangeType": "Modify",
+     "before": "Array",
+     "after": "array"
+    }
+   ]
+  }
+ ]
+}

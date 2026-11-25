@@ -1,0 +1,64 @@
+{
+ "note": "Public docs and tutorials, not arm-template-whatif issues. 'real' = a change the page itself says it makes (edit) or presents as a genuine difference (drift). Written 2026-11-25 after the rules were narrowed; scored once.",
+ "issues": {
+  "docs-bicep-vnet": {
+   "default": "real",
+   "kind": "edit",
+   "url": "https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deploy-what-if.md",
+   "evidence": "Bicep deploy-what-if page: the tutorial's second Bicep/template drops tag Owner, changes the address prefix 10.0.0.0/16 to 10.0.0.0/15 and removes subnet001; the page says so in its text",
+   "overrides": [
+    {
+     "path": "properties.privateEndpointVNetPolicies",
+     "label": "noise",
+     "evidence": "page: properties listed as deleted that are not in the file but are set as defaults during deployment are noise"
+    },
+    {
+     "path": "properties.enableVmProtection",
+     "label": "noise",
+     "evidence": "enableVmProtection: false is in both the before and after Bicep file, so it is not an edit"
+    }
+   ]
+  },
+  "docs-arm-vnet": {
+   "default": "real",
+   "kind": "edit",
+   "url": "https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/templates/deploy-what-if.md",
+   "evidence": "ARM deploy-what-if page: the tutorial's second Bicep/template drops tag Owner, changes the address prefix 10.0.0.0/16 to 10.0.0.0/15 and removes subnet001; the page says so in its text",
+   "overrides": []
+  },
+  "docs-bicep-utcnow": {
+   "default": "real",
+   "kind": "edit",
+   "url": "https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deploy-what-if.md",
+   "evidence": "the Bicep file sets tags.lastDeployedOn from utcNow() on purpose; the page shows the unevaluated expression as the change"
+  },
+  "docs-stacks-drift": {
+   "default": "real",
+   "kind": "drift",
+   "url": "https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deployment-stacks-what-if.md",
+   "evidence": "page: a port and a tag value were changed and a tag was added outside the stack; what-if shows what reapplying the stack would revert"
+  },
+  "docs-stacks-props": {
+   "default": "real",
+   "kind": "drift",
+   "url": "https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deployment-stacks-what-if.md",
+   "evidence": "page example of property changes a stack what-if reports (sku, tag removed, tag added)"
+  },
+  "blog-oneuptime-plan": {
+   "default": "real",
+   "kind": "edit",
+   "url": "https://github.com/OneUptime/blog/blob/master/posts/2026-02-16-how-to-use-bicep-what-if-deployments-to-preview-azure-infrastructure-changes/README.md",
+   "evidence": "post: the plan SKU is upgraded and the instance count increased; illustrative output in a blog post"
+  },
+  "repo-biceplessons": {
+   "default": "noise",
+   "url": "https://github.com/Gordonby/BicepLessons/blob/main/ParentChildDelete.md",
+   "evidence": "author: redeploying the same file, expected no changes"
+  },
+  "repo-denoise-readme": {
+   "default": "noise",
+   "url": "https://github.com/ottijp/az-deployment-denoise/blob/main/README.md",
+   "evidence": "README: the two creations are shown right after az deployment create with no template change"
+  }
+ }
+}

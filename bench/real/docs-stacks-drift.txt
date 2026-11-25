@@ -1,0 +1,17 @@
+# Deployment stacks what-if page, "Interpret the results"
+# source: https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deployment-stacks-what-if.md
+
+Changes to Managed Resources:
+
+Azure
+  ~ /subscriptions/<subscription-id>/resourceGroups/demo-rg/providers/Microsoft.Network/networkSecurityGroups/examplensg [2024-05-01]
+    = Management Status: "managed"
+    = Deny Status: "none"
+    ~ properties.securityRules:
+      ~ 0:
+        ~ properties.destinationPortRange: "8443" => "443"
+    ~ tags.env: "drifted" => "test"
+    - tags.owner: "portal"
+  + /subscriptions/<subscription-id>/resourceGroups/demo-rg/providers/Microsoft.Network/networkSecurityGroups/examplensg2 [2024-05-01]
+    = Management Status: "managed"
+    = Deny Status: "none"

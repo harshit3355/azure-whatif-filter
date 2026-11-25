@@ -1,16 +1,16 @@
 {
-  "status": "Succeeded",
-  "changes": [
+ "status": "Succeeded",
+ "changes": [
+  {
+   "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/connections/n0",
+   "changeType": "Modify",
+   "delta": [
     {
-      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/connections/n0",
-      "changeType": "Modify",
-      "delta": [
-        {
-          "path": "properties.packetCaptureDiagnosticState",
-          "propertyChangeType": "Delete",
-          "before": "x"
-        }
-      ]
+     "path": "properties.packetCaptureDiagnosticState",
+     "propertyChangeType": "Delete",
+     "before": "None"
     }
-  ]
+   ]
+  }
+ ]
 }
