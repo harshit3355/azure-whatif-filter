@@ -138,6 +138,11 @@ Labels: `real` is a change the page says it makes (the tutorial drops tag `Owner
 
 Limits of this set: the aim was 20 or more real lines and I found 17 (13 distinct). The docs examples are illustrative, and 6 of the 17 are stack drift rather than edits. The real lines are mostly tags, SKUs and ports that no rule touches, so 0 hidden mostly shows that the type-specific rules do not reach them; it does not show that no deliberate edit can be hidden. The pretty text has no before state, so the `privateIPAddress` condition is not exercised here (unit tests cover it on JSON input). No already-seen lines were re-labelled: a scan of the unknown lines in the old corpus found no reporter statement of an intended change beyond #208, which was already `real`.
 
+## Prior art
+
+- [ottijp/az-deployment-denoise](https://github.com/ottijp/az-deployment-denoise) (2024) does the same job: it reduces false positives in `az deployment what-if` output by filtering out unnecessary changes. Its README is one of the sources of the real-change set above. This tool adds evidence-cited rules, JSON and text input, CI exit codes and the measured benchmark.
+- Microsoft's [arm-template-whatif](https://github.com/Azure/arm-template-whatif) repository tracks what-if noise as issues, and is the source of the rules and the benchmark corpus. Deployment stacks now drop unchanged properties against a stored baseline. That fix applies only to stacks, not to ordinary deployments.
+
 ## License
 
 Apache 2.0, see [LICENSE](LICENSE).
