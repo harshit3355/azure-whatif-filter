@@ -8,7 +8,7 @@
       "after": {"name": "nic1"},
       "delta": [
         {"path": "properties.ipConfigurations", "propertyChangeType": "Array", "children": [
-          {"path": "[0]", "propertyChangeType": "Modify", "children": [
+          {"path": "0", "propertyChangeType": "Modify", "children": [
             {"path": "properties.privateIPAddress", "propertyChangeType": "Delete", "before": "10.0.0.4"}
           ]}
         ]},

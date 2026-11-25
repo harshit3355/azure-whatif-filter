@@ -65,6 +65,67 @@ rules:
     change_types: [Delete]
     source: https://github.com/Azure/arm-template-whatif/issues/366
 
+  - id: web-site-config-defaults
+    description: App Service site config defaults that what-if reports as added although the template did not change (reported in four design issues 80, 131, 158 and 215).
+    resource_type: Microsoft.Web/sites
+    paths:
+      - properties.siteConfig.localMySqlEnabled
+      - properties.siteConfig.netFrameworkVersion
+      - properties.siteConfig.http20Enabled
+      - properties.siteConfig.cors
+      - properties.siteConfig.use32BitWorkerProcess
+    change_types: [Create]
+    source: https://github.com/Azure/arm-template-whatif/issues/158
+
+  - id: subnet-private-endpoint-network-policies
+    description: privateEndpointNetworkPolicies on a subnet reported as modified when it did not change.
+    resource_type: Microsoft.Network/virtualNetworks
+    paths:
+      - properties.subnets.#.properties.privateEndpointNetworkPolicies
+    change_types: [Modify]
+    source: https://github.com/Azure/arm-template-whatif/issues/394
+
+  - id: connection-packet-capture-state
+    description: packetCaptureDiagnosticState is server-populated and reported as deleted.
+    resource_type: Microsoft.Network/connections
+    paths:
+      - properties.packetCaptureDiagnosticState
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/117
+
+  - id: insights-component-defaults
+    description: Application Insights Flow_Type and Request_Source reported as added on every run.
+    resource_type: Microsoft.Insights/components
+    paths:
+      - properties.Flow_Type
+      - properties.Request_Source
+    change_types: [Create]
+    source: https://github.com/Azure/arm-template-whatif/issues/248
+
+  - id: proactive-detection-rule-definitions
+    description: Server-filled rule definitions reported as deleted.
+    resource_type: Microsoft.Insights/components/proactiveDetectionConfigs
+    paths:
+      - properties.ruleDefinitions
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/193
+
+  - id: workbook-time-modified
+    description: timeModified is a server-set timestamp.
+    resource_type: Microsoft.Insights/workbooks
+    paths:
+      - properties.timeModified
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/57
+
+  - id: automation-registration-url
+    description: RegistrationUrl is a read-only value.
+    resource_type: Microsoft.Automation/automationAccounts
+    paths:
+      - properties.RegistrationUrl
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/104
+
   - id: no-effect
     description: What-if itself marks the property as having no effect on the deployment.
     condition: no-effect

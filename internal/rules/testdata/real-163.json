@@ -1,0 +1,18 @@
+{
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myRG/providers/Microsoft.Network/virtualNetworks/myVNet",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.virtualnetworkpeerings",
+          "propertyChangeType": "Delete",
+          "before": [{}],
+          "after": null,
+          "children": null
+        }
+      ],
+      "unsupportedReason": null
+    }
+  ]
+}

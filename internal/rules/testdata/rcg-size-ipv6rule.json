@@ -15,7 +15,7 @@
           "propertyChangeType": "Array",
           "children": [
             {
-              "path": "[0]",
+              "path": "0",
               "propertyChangeType": "Modify",
               "children": [
                 {
@@ -23,7 +23,7 @@
                   "propertyChangeType": "Array",
                   "children": [
                     {
-                      "path": "[0]",
+                      "path": "0",
                       "propertyChangeType": "Modify",
                       "children": [
                         {

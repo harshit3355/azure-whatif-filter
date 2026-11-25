@@ -180,7 +180,7 @@ func matchSegs(pat, segs []string) bool {
 
 func segMatch(p, s string) bool {
 	if p == "#" {
-		return s != "" && strings.Trim(s, "0123456789") == ""
+		return strings.Trim(strings.TrimPrefix(s, "_"), "0123456789") == "" && strings.Trim(s, "_") != ""
 	}
 	ok, _ := path.Match(strings.ToLower(p), strings.ToLower(s))
 	return ok

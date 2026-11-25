@@ -169,3 +169,29 @@ func TestPathPatterns(t *testing.T) {
 		}
 	}
 }
+
+// Real JSON shape from https://github.com/Azure/arm-template-whatif/issues/163
+// and /259: lower-case dotted paths from the resource root, "children": null,
+// "after": null. No rule covers it, so it must stay a real change.
+func TestRealJSONShapeIsKept(t *testing.T) {
+	rep := Filter(loadResult(t, "testdata/real-163.json"), loadRules(t))
+	if !rep.Real || len(rep.Resources[0].Dropped) != 0 {
+		t.Fatalf("%+v", rep.Resources)
+	}
+}
+
+// Newer what-if responses name array elements "_0" instead of "0" (see
+// _parse_array_item_path in Azure CLI's resource/_formatters.py).
+func TestUnderscoreArrayIndex(t *testing.T) {
+	s := loadRules(t)
+	d := whatif.Delta{PropertyChangeType: "Delete"}
+	for _, p := range []string{"0", "_0", "[0]"} {
+		full := "properties.ipConfigurations." + p + ".properties.privateIPAddress"
+		if p == "[0]" {
+			full = "properties.ipConfigurations[0].properties.privateIPAddress"
+		}
+		if s.Find("Microsoft.Network/networkInterfaces", full, d) == nil {
+			t.Errorf("no match for %s", full)
+		}
+	}
+}

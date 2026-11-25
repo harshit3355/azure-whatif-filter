@@ -1,0 +1,784 @@
+{
+ "issues": {
+  "8": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/8"
+  },
+  "9": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "maintainer": "The fix has been deployed to all public regions. @neilpeterson, can you confirm it's working for you?",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/9"
+  },
+  "10": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "maintainer": "@neilpeterson, all the fixes should now be deployed to all public regions. Can you confirm it's working as expected for you?",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/10"
+  },
+  "11": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/11"
+  },
+  "12": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/12"
+  },
+  "26": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "maintainer": "We have checked in a fix for this behavior to an internal repo and it is awaiting deployment. If diagnosticSettings or other resource types with similar behavio",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/26"
+  },
+  "27": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/27"
+  },
+  "48": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/48"
+  },
+  "49": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/49"
+  },
+  "50": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/50"
+  },
+  "51": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/51"
+  },
+  "52": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/52"
+  },
+  "55": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/55"
+  },
+  "57": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/57"
+  },
+  "58": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/58"
+  },
+  "59": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/59"
+  },
+  "60": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/60"
+  },
+  "61": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/61"
+  },
+  "62": {
+   "default": "noise",
+   "evidence": "reporter: \"Excluding the noise of false positives one of the array's has property that is turned from true to false\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/62"
+  },
+  "68": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/68"
+  },
+  "69": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/69"
+  },
+  "70": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/70"
+  },
+  "71": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/71"
+  },
+  "74": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/74"
+  },
+  "75": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/75"
+  },
+  "76": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/76"
+  },
+  "77": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/77"
+  },
+  "80": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/80"
+  },
+  "81": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/81"
+  },
+  "82": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/82"
+  },
+  "85": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/85"
+  },
+  "87": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/87"
+  },
+  "89": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/89"
+  },
+  "92": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/92"
+  },
+  "93": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/93"
+  },
+  "97": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/97"
+  },
+  "99": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/99"
+  },
+  "100": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/100"
+  },
+  "101": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/101"
+  },
+  "103": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/103"
+  },
+  "104": {
+   "default": "noise",
+   "evidence": "reporter: \"NOISE REPORT: Microsoft\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/104"
+  },
+  "105": {
+   "default": "noise",
+   "evidence": "reporter: \"NOISE REPORT: Microsoft\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/105"
+  },
+  "110": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/110"
+  },
+  "111": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/111"
+  },
+  "112": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/112"
+  },
+  "113": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/113"
+  },
+  "117": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/117"
+  },
+  "118": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/118"
+  },
+  "119": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/119"
+  },
+  "120": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/120"
+  },
+  "121": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/121"
+  },
+  "127": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/127"
+  },
+  "128": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/128"
+  },
+  "131": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/131"
+  },
+  "132": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/132"
+  },
+  "133": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/133"
+  },
+  "140": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/140"
+  },
+  "141": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/141"
+  },
+  "142": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/142"
+  },
+  "144": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/144"
+  },
+  "146": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/146"
+  },
+  "156": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/156"
+  },
+  "158": {
+   "default": "noise",
+   "evidence": "reporter: \"Doing what-if on the same template that was just deployed should produce no noise\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/158"
+  },
+  "164": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/164"
+  },
+  "167": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/167"
+  },
+  "168": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/168"
+  },
+  "169": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/169"
+  },
+  "170": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/170"
+  },
+  "171": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/171"
+  },
+  "173": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/173"
+  },
+  "174": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/174"
+  },
+  "177": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/177"
+  },
+  "178": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed)\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/178"
+  },
+  "179": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/179"
+  },
+  "180": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed)\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/180"
+  },
+  "188": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/188"
+  },
+  "190": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/190"
+  },
+  "192": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/192"
+  },
+  "193": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/193"
+  },
+  "194": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/194"
+  },
+  "195": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/195"
+  },
+  "200": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/200"
+  },
+  "202": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/202"
+  },
+  "205": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/205"
+  },
+  "207": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/207"
+  },
+  "208": {
+   "default": "unknown",
+   "evidence": "reporter: \"I expected to see the privateIPAddress change since I removed the explicit property ... but not the `vnetEncryptionSupported` property since (a) I didn't change it, and (b) it appears to be read-only\"",
+   "overrides": [
+    {
+     "path": "properties.vnetEncryptionSupported",
+     "label": "noise",
+     "evidence": "reporter: not changed by me, read-only"
+    },
+    {
+     "path": "properties.ipConfigurations.0.properties.privateIPAddress",
+     "label": "real",
+     "evidence": "reporter: \"I expected to see the privateIPAddress change since I removed the explicit property\""
+    }
+   ],
+   "url": "https://github.com/Azure/arm-template-whatif/issues/208"
+  },
+  "215": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/215"
+  },
+  "216": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/216"
+  },
+  "221": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/221"
+  },
+  "224": {
+   "default": "noise",
+   "evidence": "reporter: \"I'd expect nothing\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/224"
+  },
+  "225": {
+   "default": "noise",
+   "evidence": "reporter: \"## The isAzureMonitorTargetEnabled shows as a deleted property and storageEndpoint shows as a modified property when it has not been modified\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/225"
+  },
+  "235": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/235"
+  },
+  "237": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/237"
+  },
+  "245": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/245"
+  },
+  "248": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/248"
+  },
+  "249": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/249"
+  },
+  "254": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/254"
+  },
+  "262": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since:\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/262"
+  },
+  "265": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/265"
+  },
+  "267": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/267"
+  },
+  "283": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/283"
+  },
+  "284": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/284"
+  },
+  "286": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/286"
+  },
+  "291": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified since the resources were deployed)\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/291"
+  },
+  "294": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/294"
+  },
+  "295": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/295"
+  },
+  "298": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/298"
+  },
+  "299": {
+   "default": "noise",
+   "evidence": "reporter adds the tag app: ccc to the disk and says \"we will get noise\" for the other lines",
+   "overrides": [
+    {
+     "path": "tags.app",
+     "label": "real",
+     "evidence": "reporter added this tag on purpose; \"new tag will be added to disk\""
+    }
+   ],
+   "maintainer": "Thanks for raising this, and for your patience, it was recently picked up as an open issue for the ARM Deployments team to review. Apologies it sat for so long.",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/299"
+  },
+  "303": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/303"
+  },
+  "309": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/309"
+  },
+  "315": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/315"
+  },
+  "323": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/323"
+  },
+  "324": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/324"
+  },
+  "325": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/325"
+  },
+  "326": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/326"
+  },
+  "327": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/327"
+  },
+  "328": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/328"
+  },
+  "330": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/330"
+  },
+  "331": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/331"
+  },
+  "332": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/332"
+  },
+  "334": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/334"
+  },
+  "337": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/337"
+  },
+  "340": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/340"
+  },
+  "349": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/349"
+  },
+  "350": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/350"
+  },
+  "351": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/351"
+  },
+  "352": {
+   "default": "noise",
+   "evidence": "reporter: \"**Expected response** I expected no noise since the template has not been modified since the resources were deployed\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/352"
+  },
+  "356": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/356"
+  },
+  "360": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/360"
+  },
+  "372": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/372"
+  },
+  "376": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/376"
+  },
+  "379": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/379"
+  },
+  "381": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/381"
+  },
+  "390": {
+   "default": "noise",
+   "evidence": "reporter: \"Web/staticSites@2024-04-01 noise report\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/390"
+  },
+  "391": {
+   "default": "noise",
+   "evidence": "reporter: \"Web/staticSites/customDomains noise report\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/391"
+  },
+  "394": {
+   "default": "noise",
+   "evidence": "reporter: \"What-if is incorrectly showing that privateEndpointNetworkPolicies will be 'Enabled'\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/394",
+   "rule_source": true
+  },
+  "397": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/397"
+  },
+  "398": {
+   "default": "noise",
+   "evidence": "reporter: \"\"I expected no noise since the template has not been modified since the resources were deployed)**\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/398"
+  },
+  "401": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/401"
+  },
+  "405": {
+   "default": "noise",
+   "evidence": "reporter: \"Noise for unchanged and omitted properties in Microsoft\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/405"
+  },
+  "406": {
+   "default": "noise",
+   "evidence": "reporter: \"Azure Resource Manager What-If shows false positive for PolicyDefinitions with extra bracket character\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/406"
+  },
+  "418": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected *no noise* since the template has not been modified and the resource configuration is already fully deployed and up-to-date\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/418"
+  },
+  "419": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the template has not been modified and the app settings configuration is already fully deployed and up-to-date\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/419"
+  },
+  "420": {
+   "default": "noise",
+   "evidence": "reporter: \"I expected no noise since the App Service configuration has not been modified and is already deployed with the same settings\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/420"
+  },
+  "425": {
+   "default": "noise",
+   "evidence": "\"the order is not deterministic and sometimes generates changes that are effectively just moving the array elements around for the probes\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/425",
+   "rule_source": true
+  },
+  "427": {
+   "default": "noise",
+   "evidence": "reporter: \"**Expected response** I expected no noise, since there are no real changes\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/427"
+  },
+  "430": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/430"
+  },
+  "439": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/439"
+  },
+  "440": {
+   "default": "noise",
+   "evidence": "reporter: \"What-If on API Management instance shows false positives on `oAuth2AuthenticationSettings`\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/440"
+  },
+  "441": {
+   "default": "noise",
+   "evidence": "reporter: \"In my tests the case from #388 (a runtime property such as `principalId` passed unchanged to another module) works now\"",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/441"
+  },
+  "445": {
+   "default": "unknown",
+   "evidence": "no statement about which lines are spurious",
+   "url": "https://github.com/Azure/arm-template-whatif/issues/445"
+  }
+ }
+}

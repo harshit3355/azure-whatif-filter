@@ -6,6 +6,7 @@
 package main
 
 import (
+	"bytes"
 	_ "embed"
 	"encoding/json"
 	"errors"
@@ -51,8 +52,18 @@ func run(args []string, in io.Reader, stdout, stderr io.Writer) int {
 	if err != nil {
 		return fail(stderr, err)
 	}
-	res, err := whatif.Parse(in)
+	var input []byte
+	input, err = io.ReadAll(in)
 	if err != nil {
+		return fail(stderr, err)
+	}
+	var res *whatif.Result
+	if whatif.LooksLikeText(input) {
+		res = whatif.ParseText(input)
+		if len(res.Changes) == 0 {
+			return fail(stderr, errors.New("input is neither what-if JSON nor what-if text (no resource lines found)"))
+		}
+	} else if res, err = whatif.Parse(bytes.NewReader(input)); err != nil {
 		return fail(stderr, err)
 	}
 	if res.HasError() {

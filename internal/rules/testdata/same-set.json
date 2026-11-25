@@ -26,7 +26,7 @@
           ],
           "children": [
             {
-              "path": "[0]",
+              "path": "0",
               "propertyChangeType": "Modify",
               "children": [
                 {
@@ -38,7 +38,7 @@
               ]
             },
             {
-              "path": "[1]",
+              "path": "1",
               "propertyChangeType": "Modify",
               "children": [
                 {
