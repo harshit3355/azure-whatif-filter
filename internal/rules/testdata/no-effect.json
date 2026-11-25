@@ -1,0 +1,17 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/virtualNetworks/vnet",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.subnets[0].type",
+          "propertyChangeType": "NoEffect",
+          "before": "Microsoft.Network/virtualNetworks/subnets",
+          "after": "Microsoft.Network/virtualNetworks/subnets"
+        }
+      ]
+    }
+  ]
+}

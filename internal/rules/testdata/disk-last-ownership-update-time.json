@@ -1,0 +1,16 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Compute/disks/disk1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.LastOwnershipUpdateTime",
+          "propertyChangeType": "Delete",
+          "before": "2024-01-01T00:00:00.0000000+00:00"
+        }
+      ]
+    }
+  ]
+}

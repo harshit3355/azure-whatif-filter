@@ -1,0 +1,16 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.OperationsManagement/solutions/sol1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.creationTime",
+          "propertyChangeType": "Delete",
+          "before": "2024-01-01T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

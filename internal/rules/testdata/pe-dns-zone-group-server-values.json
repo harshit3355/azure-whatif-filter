@@ -1,0 +1,38 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/privateEndpoints/pe1/privateDnsZoneGroups/default",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.privateDnsZoneConfigs",
+          "propertyChangeType": "Array",
+          "children": [
+            {
+              "path": "[0]",
+              "propertyChangeType": "Modify",
+              "children": [
+                {
+                  "path": "etag",
+                  "propertyChangeType": "Delete",
+                  "before": "W/\"00000000-0000-0000-0000-000000000000\""
+                },
+                {
+                  "path": "id",
+                  "propertyChangeType": "Delete",
+                  "before": "/subscriptions/0/resourceGroups/rg/providers/Microsoft.Network/privateDnsZones/z/config"
+                },
+                {
+                  "path": "properties.provisioningState",
+                  "propertyChangeType": "Delete",
+                  "before": "Succeeded"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

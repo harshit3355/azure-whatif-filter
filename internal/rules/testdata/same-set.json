@@ -1,0 +1,57 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.App/containerApps/app1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.template.containers[0].probes",
+          "propertyChangeType": "Array",
+          "before": [
+            {
+              "type": "Liveness"
+            },
+            {
+              "type": "Readiness"
+            }
+          ],
+          "after": [
+            {
+              "type": "Readiness"
+            },
+            {
+              "type": "Liveness"
+            }
+          ],
+          "children": [
+            {
+              "path": "[0]",
+              "propertyChangeType": "Modify",
+              "children": [
+                {
+                  "path": "type",
+                  "propertyChangeType": "Modify",
+                  "before": "Liveness",
+                  "after": "Readiness"
+                }
+              ]
+            },
+            {
+              "path": "[1]",
+              "propertyChangeType": "Modify",
+              "children": [
+                {
+                  "path": "type",
+                  "propertyChangeType": "Modify",
+                  "before": "Readiness",
+                  "after": "Liveness"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

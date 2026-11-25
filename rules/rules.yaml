@@ -1,0 +1,99 @@
+# Noise rules. The first matching rule wins, so specific rules come first.
+# A rule with a condition is generic; a rule without one is specific and
+# matches on resource_type, paths and change_types alone.
+# paths: "**" = any number of segments, "#" = array index, "*" inside a
+# segment is a glob. Matching ignores case.
+rules:
+  - id: nic-server-defaults
+    description: Network interface properties the service fills in that the template never sets (kind, allowPort25Out, the assigned private IP address).
+    resource_type: Microsoft.Network/networkInterfaces
+    paths:
+      - kind
+      - properties.allowPort25Out
+      - properties.ipConfigurations.#.properties.privateIPAddress
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/369
+
+  - id: firewall-policy-size
+    description: properties.size on a firewall policy is a server-reported size, not a setting.
+    resource_type: Microsoft.Network/firewallPolicies
+    paths:
+      - properties.size
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/367
+
+  - id: rcg-size-ipv6rule
+    description: properties.size and the per-rule ipv6Rule flag on a firewall policy rule collection group are not settable properties.
+    resource_type: Microsoft.Network/firewallPolicies/ruleCollectionGroups
+    paths:
+      - properties.size
+      - properties.ruleCollections.#.rules.#.ipv6Rule
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/368
+
+  - id: pe-dns-zone-group-server-values
+    description: etag, id and provisioningState inside privateDnsZoneConfigs of a private endpoint DNS zone group.
+    resource_type: Microsoft.Network/privateEndpoints/privateDnsZoneGroups
+    paths:
+      - properties.privateDnsZoneConfigs.#.etag
+      - properties.privateDnsZoneConfigs.#.id
+      - properties.privateDnsZoneConfigs.#.properties.provisioningState
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/363
+
+  - id: private-link-scope-scopeid
+    description: properties.scopeId on an Azure Monitor private link scope is a server-generated GUID.
+    resource_type: microsoft.insights/privateLinkScopes
+    paths:
+      - properties.scopeId
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/364
+
+  - id: disk-last-ownership-update-time
+    description: properties.LastOwnershipUpdateTime on a managed disk is a server-set timestamp.
+    resource_type: Microsoft.Compute/disks
+    paths:
+      - properties.LastOwnershipUpdateTime
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/365
+
+  - id: solution-creation-time
+    description: properties.creationTime on an Operations Management solution is a server-set timestamp.
+    resource_type: Microsoft.OperationsManagement/solutions
+    paths:
+      - properties.creationTime
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/366
+
+  - id: no-effect
+    description: What-if itself marks the property as having no effect on the deployment.
+    condition: no-effect
+    change_types: [NoEffect]
+    source: https://github.com/Azure/arm-template-whatif/issues/394
+
+  - id: read-only-server-values
+    description: Deletion of server-populated properties (provisioningState, resourceGuid, etag, and the id of an array element) that a template never sets.
+    condition: read-only
+    paths:
+      - "**.provisioningState"
+      - "**.resourceGuid"
+      - "**.etag"
+      - "**.#.id"
+    change_types: [Delete]
+    source: https://github.com/Azure/arm-template-whatif/issues/363
+
+  - id: same-set
+    description: An array whose elements are the same before and after, only in another order.
+    condition: same-set
+    change_types: [Modify, Array]
+    source: https://github.com/Azure/arm-template-whatif/issues/425
+
+  - id: case-insensitive-equal
+    description: Location and resource ID values that differ only in letter case. Limited to location and id-like properties.
+    condition: case-insensitive-equal
+    paths:
+      - "**.location"
+      - "**.id"
+      - "**.*Id"
+    change_types: [Modify]
+    source: https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-what-if

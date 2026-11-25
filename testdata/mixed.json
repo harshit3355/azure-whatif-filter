@@ -1,0 +1,66 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/new1",
+      "changeType": "Create",
+      "after": {
+        "name": "new1"
+      }
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.KeyVault/vaults/old1",
+      "changeType": "Delete",
+      "before": {
+        "name": "old1"
+      }
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/networkInterfaces/nic1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "kind",
+          "propertyChangeType": "Delete",
+          "before": "Regular"
+        },
+        {
+          "path": "properties.enableAcceleratedNetworking",
+          "propertyChangeType": "Modify",
+          "before": false,
+          "after": true
+        },
+        {
+          "path": "properties.dnsSettings.dnsServers",
+          "propertyChangeType": "Delete",
+          "before": [
+            "10.0.0.9"
+          ]
+        }
+      ]
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/firewallPolicies/policy1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.size",
+          "propertyChangeType": "Delete",
+          "before": "0.001 MB"
+        }
+      ]
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/sa1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "location",
+          "propertyChangeType": "Modify",
+          "before": "westeurope",
+          "after": "WestEurope"
+        }
+      ]
+    }
+  ]
+}

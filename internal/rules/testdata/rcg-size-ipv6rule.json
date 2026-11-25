@@ -1,0 +1,45 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/firewallPolicies/policy1/ruleCollectionGroups/rcg1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.size",
+          "propertyChangeType": "Delete",
+          "before": "0.001937866 MB"
+        },
+        {
+          "path": "properties.ruleCollections",
+          "propertyChangeType": "Array",
+          "children": [
+            {
+              "path": "[0]",
+              "propertyChangeType": "Modify",
+              "children": [
+                {
+                  "path": "rules",
+                  "propertyChangeType": "Array",
+                  "children": [
+                    {
+                      "path": "[0]",
+                      "propertyChangeType": "Modify",
+                      "children": [
+                        {
+                          "path": "ipv6Rule",
+                          "propertyChangeType": "Delete",
+                          "before": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/networkInterfaces/nic1",
+      "changeType": "Modify",
+      "before": {"name": "nic1"},
+      "after": {"name": "nic1"},
+      "delta": [
+        {"path": "properties.ipConfigurations", "propertyChangeType": "Array", "children": [
+          {"path": "[0]", "propertyChangeType": "Modify", "children": [
+            {"path": "properties.privateIPAddress", "propertyChangeType": "Delete", "before": "10.0.0.4"}
+          ]}
+        ]},
+        {"path": "kind", "propertyChangeType": "Delete", "before": "Regular", "after": null}
+      ]
+    },
+    {"resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/sa1", "changeType": "Create", "after": {"name": "sa1"}}
+  ]
+}

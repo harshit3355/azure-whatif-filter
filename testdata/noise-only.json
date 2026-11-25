@@ -1,0 +1,32 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/firewallPolicies/policy1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.size",
+          "propertyChangeType": "Delete",
+          "before": "0.001 MB"
+        }
+      ]
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/sa1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "location",
+          "propertyChangeType": "Modify",
+          "before": "westeurope",
+          "after": "WestEurope"
+        }
+      ]
+    },
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/sa2",
+      "changeType": "NoChange"
+    }
+  ]
+}

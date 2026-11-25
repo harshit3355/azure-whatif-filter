@@ -1,0 +1,16 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Network/firewallPolicies/policy1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "properties.size",
+          "propertyChangeType": "Delete",
+          "before": "0.001879692 MB"
+        }
+      ]
+    }
+  ]
+}

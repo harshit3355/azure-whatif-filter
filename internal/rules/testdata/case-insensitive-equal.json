@@ -1,0 +1,23 @@
+{
+  "status": "Succeeded",
+  "changes": [
+    {
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/sa1",
+      "changeType": "Modify",
+      "delta": [
+        {
+          "path": "location",
+          "propertyChangeType": "Modify",
+          "before": "westeurope",
+          "after": "WestEurope"
+        },
+        {
+          "path": "properties.subnetId",
+          "propertyChangeType": "Modify",
+          "before": "/subscriptions/0/resourceGroups/RG/subnets/a",
+          "after": "/subscriptions/0/resourcegroups/rg/subnets/a"
+        }
+      ]
+    }
+  ]
+}
