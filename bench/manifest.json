@@ -1,0 +1,1069 @@
+{
+ "note": "Third-party what-if text the benchmark reads but this repository does not store. bench/make_corpus.py fetches each file from its source and replaces every GUID; sha256 is of the file it writes. comment_id null: the text comes from the issue body.",
+ "files": [
+  {
+   "file": "bench/corpus/8.txt",
+   "issue": 8,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/8",
+   "comment_id": null,
+   "sha256": "f45a64086edd1ab3833246acd121b094efe52f6da7c31b916625c3a651104bfa"
+  },
+  {
+   "file": "bench/corpus/9.txt",
+   "issue": 9,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/9",
+   "comment_id": null,
+   "sha256": "7e1aaafe1eeb3613a3789f4ea0ac69ff71608615f5a2d15c159e0395ec75b0ad"
+  },
+  {
+   "file": "bench/corpus/10.txt",
+   "issue": 10,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/10",
+   "comment_id": null,
+   "sha256": "9224f2d7f6630b06027d9829c9f5e02b2963f97b6a49ae2833037cca7baac10b"
+  },
+  {
+   "file": "bench/corpus/11.txt",
+   "issue": 11,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/11",
+   "comment_id": null,
+   "sha256": "28db90919cd3b6b67d97411c789ae53ba6da0b70c41baa3a281fa1d1b0ac7d78"
+  },
+  {
+   "file": "bench/corpus/12.txt",
+   "issue": 12,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/12",
+   "comment_id": null,
+   "sha256": "7a2bf2f92247dcd68049249f26996252ed24c39ab59d5a0824ebfdf7f55769ef"
+  },
+  {
+   "file": "bench/corpus/26.txt",
+   "issue": 26,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/26",
+   "comment_id": null,
+   "sha256": "d7c2d2e1779407bc078e7335546fea9af1601a9e4e578d178f33a2292cf82f73"
+  },
+  {
+   "file": "bench/corpus/27.txt",
+   "issue": 27,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/27",
+   "comment_id": null,
+   "sha256": "5556d7f13bc57bdee87e0095750837031f33f3d65ddb9b5b91a81c010d1a9fc8"
+  },
+  {
+   "file": "bench/corpus/48.txt",
+   "issue": 48,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/48",
+   "comment_id": null,
+   "sha256": "c7e5110bdb7606239fa2d33452401cd86420deea988f6525f96cf63f6b44055c"
+  },
+  {
+   "file": "bench/corpus/49.txt",
+   "issue": 49,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/49",
+   "comment_id": null,
+   "sha256": "b2833afec52770e8f500af5363398b3fa2d59a17d1c08cffbe033639a7c74de2"
+  },
+  {
+   "file": "bench/corpus/50.txt",
+   "issue": 50,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/50",
+   "comment_id": null,
+   "sha256": "9e6acf7cd75f1b3187e8a0b904385d1499593038eaf3114bcfca5683b8e88d2e"
+  },
+  {
+   "file": "bench/corpus/51.txt",
+   "issue": 51,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/51",
+   "comment_id": null,
+   "sha256": "fdc9bfb4c0fb3b2cd11413b5f9a5c30ebea2bb9dff641ab5d09cea48fe090a14"
+  },
+  {
+   "file": "bench/corpus/52.txt",
+   "issue": 52,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/52",
+   "comment_id": null,
+   "sha256": "80b7ed125cba6b2ea9dbade10b08487ea27703973625add876ab590b601a7811"
+  },
+  {
+   "file": "bench/corpus/55.txt",
+   "issue": 55,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/55",
+   "comment_id": null,
+   "sha256": "0e383fea6d5ebee7959c8a5333d236bc363592d95563f039c441a1686c21c85c"
+  },
+  {
+   "file": "bench/corpus/57.txt",
+   "issue": 57,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/57",
+   "comment_id": null,
+   "sha256": "4db8a0462c2a275806502be38602ef7f8fba00ab3e7065b0e1eacbb48e51ad61"
+  },
+  {
+   "file": "bench/corpus/58.txt",
+   "issue": 58,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/58",
+   "comment_id": null,
+   "sha256": "b2894de123329c7e39fab802c39fc5de24d8b6a71131c1a197722fd17d96920b"
+  },
+  {
+   "file": "bench/corpus/59.txt",
+   "issue": 59,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/59",
+   "comment_id": null,
+   "sha256": "81a42b9a5ede91fb70a27e3e71eb451c17b0d52d2fdf04aa8e020954b687773a"
+  },
+  {
+   "file": "bench/corpus/60.txt",
+   "issue": 60,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/60",
+   "comment_id": null,
+   "sha256": "72d1e0b60164ffe718d67a06e22beb556116001f9d44de35d10cd4aa42d6c17c"
+  },
+  {
+   "file": "bench/corpus/61.txt",
+   "issue": 61,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/61",
+   "comment_id": null,
+   "sha256": "9e7492eeffd0110a1d9e72413fb208efb1cc831f80923f5c1bf5a711731e56db"
+  },
+  {
+   "file": "bench/corpus/62.txt",
+   "issue": 62,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/62",
+   "comment_id": null,
+   "sha256": "ea84ba2b4cdd56f6a94118f4d940bc85617bae6719e2793e97c94ff60363d628"
+  },
+  {
+   "file": "bench/corpus/68.txt",
+   "issue": 68,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/68",
+   "comment_id": null,
+   "sha256": "4f95782bb305781f219c46deed2975de9efcc2d22f4dc9f86c65db866b1edbf1"
+  },
+  {
+   "file": "bench/corpus/69.txt",
+   "issue": 69,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/69",
+   "comment_id": null,
+   "sha256": "96f811b360c3fed9b3db5a12c741f671f3f0b71da4bb32a5337cc027d833bf4a"
+  },
+  {
+   "file": "bench/corpus/70.txt",
+   "issue": 70,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/70",
+   "comment_id": null,
+   "sha256": "d8489a678a07b4cdf45c7bcbe8f22a9338c1947cb09c8a6b925f46be7c620eb9"
+  },
+  {
+   "file": "bench/corpus/71.txt",
+   "issue": 71,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/71",
+   "comment_id": null,
+   "sha256": "7bbd4c796f0f903aa57b27f877a50ba1a5c973d6f42116e9a555819abba12126"
+  },
+  {
+   "file": "bench/corpus/74.txt",
+   "issue": 74,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/74",
+   "comment_id": null,
+   "sha256": "7e8acbe091f7583dc07712a597ad384a84cbc5ea6679c79a9a5b44b54288a4d7"
+  },
+  {
+   "file": "bench/corpus/75.txt",
+   "issue": 75,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/75",
+   "comment_id": null,
+   "sha256": "ce0973d7f09b79e37cfad8ab10715b4f34b3b928d93e8b0f2d6fa193c887390f"
+  },
+  {
+   "file": "bench/corpus/76.txt",
+   "issue": 76,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/76",
+   "comment_id": null,
+   "sha256": "8203caa8f6ee6e3f7e72b035cb943ee20e3e9f9771059a8b291b522a5ee7c335"
+  },
+  {
+   "file": "bench/corpus/77.txt",
+   "issue": 77,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/77",
+   "comment_id": null,
+   "sha256": "b92ed5caa680da73c5f5dc009dfd4e9c52bc55423d3583f705f3f4279df0a70e"
+  },
+  {
+   "file": "bench/corpus/80.txt",
+   "issue": 80,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/80",
+   "comment_id": null,
+   "sha256": "662c4cbddfcaaa2a8ab367f1d7b13034dd461620c14262d7faf6ad5b02eddc7f"
+  },
+  {
+   "file": "bench/corpus/81.txt",
+   "issue": 81,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/81",
+   "comment_id": null,
+   "sha256": "1a09b2eb66994f70fb5ef01e80dfe1e17081134f075f5bfd9d42945f1481ecf7"
+  },
+  {
+   "file": "bench/corpus/82.txt",
+   "issue": 82,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/82",
+   "comment_id": null,
+   "sha256": "72e23267a83af65ff79ddcff81a6ff614c91936c89fba9cb9b45b12cc295185c"
+  },
+  {
+   "file": "bench/corpus/85.txt",
+   "issue": 85,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/85",
+   "comment_id": null,
+   "sha256": "3ff443919a62c7a5fa1ea650ca74bba2009322ae51970086efde001724c44374"
+  },
+  {
+   "file": "bench/corpus/87.txt",
+   "issue": 87,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/87",
+   "comment_id": null,
+   "sha256": "8766a00815484bf80488b82e017befd85c7ea310370d6d1f00f4fd55b659b64d"
+  },
+  {
+   "file": "bench/corpus/89.txt",
+   "issue": 89,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/89",
+   "comment_id": null,
+   "sha256": "cfe0b22a47467d0efd1e17c3c50049171a93c4f4544715ac21c646a0537563af"
+  },
+  {
+   "file": "bench/corpus/92.txt",
+   "issue": 92,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/92",
+   "comment_id": null,
+   "sha256": "bce3479202042837b6c66603aaffd236eff56839343cc7a8dccb90b2393a1e5f"
+  },
+  {
+   "file": "bench/corpus/93.txt",
+   "issue": 93,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/93",
+   "comment_id": null,
+   "sha256": "5ceb7d44b4743c2becad25be12bdcd2f546e4f3a5d852f44bdd8f942ead8e6c4"
+  },
+  {
+   "file": "bench/corpus/97.txt",
+   "issue": 97,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/97",
+   "comment_id": null,
+   "sha256": "212e1391b8da2b61d7635e8d8211d28ed1a460ea199a7716a35343222a7e1b99"
+  },
+  {
+   "file": "bench/corpus/99.txt",
+   "issue": 99,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/99",
+   "comment_id": null,
+   "sha256": "06435430596c807b1ff301f9c43001ebdce6049531798d296656838605029c21"
+  },
+  {
+   "file": "bench/corpus/100.txt",
+   "issue": 100,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/100",
+   "comment_id": null,
+   "sha256": "8233c145d3049e3b547aba4b0c02248904f769e54b40d7d924dfdc1e9a84a68f"
+  },
+  {
+   "file": "bench/corpus/101.txt",
+   "issue": 101,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/101",
+   "comment_id": null,
+   "sha256": "1fc1f4b7bcc24ac079cbe606cbd2436be892c485760cb3b7276b33c40465adfa"
+  },
+  {
+   "file": "bench/corpus/103.txt",
+   "issue": 103,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/103",
+   "comment_id": null,
+   "sha256": "f1c8edb949b58ee631caf488f4815f41df0aa71d04ccf047efbf61bae3aa39b7"
+  },
+  {
+   "file": "bench/corpus/104.txt",
+   "issue": 104,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/104",
+   "comment_id": null,
+   "sha256": "8eaceeb95a7a14beb60e4b89ca07d3fb8f60b46452b82cf9ec8028b56eaecf8c"
+  },
+  {
+   "file": "bench/corpus/105.txt",
+   "issue": 105,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/105",
+   "comment_id": null,
+   "sha256": "16f5183f04567f868c53d7f32c974f35cbf1ad99a4de38cc3ab350feacefa525"
+  },
+  {
+   "file": "bench/corpus/110.txt",
+   "issue": 110,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/110",
+   "comment_id": null,
+   "sha256": "fdd776b9392a997b01e724a567f459a3739925e7f76dd8ac935825470e6e6ccf"
+  },
+  {
+   "file": "bench/corpus/111.txt",
+   "issue": 111,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/111",
+   "comment_id": null,
+   "sha256": "0a5826ca27c00185fbeeff1984bb4ef8e21d7717ac429385a5f059266ad88360"
+  },
+  {
+   "file": "bench/corpus/112.txt",
+   "issue": 112,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/112",
+   "comment_id": null,
+   "sha256": "d5b5d6b0eb91c979075c924af21e3474b8bfc93365f942b510a0c5ac1be04377"
+  },
+  {
+   "file": "bench/corpus/113.txt",
+   "issue": 113,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/113",
+   "comment_id": null,
+   "sha256": "f1ca1a6e7249c815a0713455657a086dadb3aec2fa686ec21cfc221002ad051c"
+  },
+  {
+   "file": "bench/corpus/117.txt",
+   "issue": 117,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/117",
+   "comment_id": null,
+   "sha256": "7de4ae8fa7d4c231cf33de99102210900f482a7643d49bf7849458932ad40f52"
+  },
+  {
+   "file": "bench/corpus/118.txt",
+   "issue": 118,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/118",
+   "comment_id": null,
+   "sha256": "17d2497f81a72c0ba1d5e526d931820c6192296a2d303a235ee5460722e83b4d"
+  },
+  {
+   "file": "bench/corpus/119.txt",
+   "issue": 119,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/119",
+   "comment_id": null,
+   "sha256": "6e5294f20e40796b46b735e524c85f8d3273c294ee72b27b8995b01dc3aa0b79"
+  },
+  {
+   "file": "bench/corpus/120.txt",
+   "issue": 120,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/120",
+   "comment_id": null,
+   "sha256": "2910614e554bace999894bda334ac777f5aabda38561e93e1f17f826270a16b2"
+  },
+  {
+   "file": "bench/corpus/121.txt",
+   "issue": 121,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/121",
+   "comment_id": null,
+   "sha256": "b7e94bdedd04ae91891a704dffe2e7287a2fa72685fd8f6acd2ad732cd23fdb8"
+  },
+  {
+   "file": "bench/corpus/127.txt",
+   "issue": 127,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/127",
+   "comment_id": null,
+   "sha256": "5ef151adf9e3a7e3c27e3d2bcd18ce0786f16ad206b7d83c50fcf404821aa9c7"
+  },
+  {
+   "file": "bench/corpus/128.txt",
+   "issue": 128,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/128",
+   "comment_id": null,
+   "sha256": "312a400003911bb65701aab6bcd06ff3827621b3555aa20428bb21a10ef65660"
+  },
+  {
+   "file": "bench/corpus/131.txt",
+   "issue": 131,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/131",
+   "comment_id": null,
+   "sha256": "e214bb50c5a1c34b24f8d2f7e683a5fc0345221540083494206d72b929201984"
+  },
+  {
+   "file": "bench/corpus/132.txt",
+   "issue": 132,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/132",
+   "comment_id": null,
+   "sha256": "1d0ae8fa8fc4048eec36ca0f04a9fe0caf25c51cff885a8f54394b39cc4e4918"
+  },
+  {
+   "file": "bench/corpus/133.txt",
+   "issue": 133,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/133",
+   "comment_id": null,
+   "sha256": "1f07fe7adaf3bb14a67f3c83fba4bf11733bf5fd1013248301c6433befca76ed"
+  },
+  {
+   "file": "bench/corpus/140.txt",
+   "issue": 140,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/140",
+   "comment_id": null,
+   "sha256": "e2763203be866d6d9ff9161e4706ccf8e8d1e739301e9ef7498433c4cd9f8714"
+  },
+  {
+   "file": "bench/corpus/141.txt",
+   "issue": 141,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/141",
+   "comment_id": null,
+   "sha256": "4a473241ebe0e2a2cd3fa053cf6c667c69fef2240cbfb0ef70b772ae89258aa3"
+  },
+  {
+   "file": "bench/corpus/142.txt",
+   "issue": 142,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/142",
+   "comment_id": null,
+   "sha256": "fe37bec61296f8627568b42dc42ad280b5f2484061d7057a102b89af5b2d3fb1"
+  },
+  {
+   "file": "bench/corpus/144.txt",
+   "issue": 144,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/144",
+   "comment_id": null,
+   "sha256": "0d6b2094bd208cbf08a550fb431617978dce685bfd10dd293ac09577f75389d9"
+  },
+  {
+   "file": "bench/corpus/146.txt",
+   "issue": 146,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/146",
+   "comment_id": null,
+   "sha256": "d2c453382bba62295e93434d236be317c2423a139db4c366edb0177a84f9c3c3"
+  },
+  {
+   "file": "bench/corpus/156.txt",
+   "issue": 156,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/156",
+   "comment_id": null,
+   "sha256": "1e5d6b495742ffebbf38ff4478076f23b3ea3e7230cc63c68a47df85ef4ad7bc"
+  },
+  {
+   "file": "bench/corpus/158.txt",
+   "issue": 158,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/158",
+   "comment_id": null,
+   "sha256": "67ba732b3e4ff600617ba6f657d9f786c1051ba41648c4eb67bb973a147e917e"
+  },
+  {
+   "file": "bench/corpus/164.txt",
+   "issue": 164,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/164",
+   "comment_id": null,
+   "sha256": "edf0d94bb97eaf90e8742e428f76aaca5224d1992709c668ad03385dc2ae3a6d"
+  },
+  {
+   "file": "bench/corpus/167.txt",
+   "issue": 167,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/167",
+   "comment_id": null,
+   "sha256": "8529d66fdf56bbfb5f6fa43cd901c7d59efc9e9e34a2bdc4045d9d0d56f64bb9"
+  },
+  {
+   "file": "bench/corpus/168.txt",
+   "issue": 168,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/168",
+   "comment_id": null,
+   "sha256": "a4d3d9e36bd956edc4f706ff65cdf7464b5eaaadfaccadc3c3a1c7fbd64618ba"
+  },
+  {
+   "file": "bench/corpus/169.txt",
+   "issue": 169,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/169",
+   "comment_id": null,
+   "sha256": "3a7c22e4f033d16dc7a81ba66f1f77f697b67e013bde337707bef757e8b66c23"
+  },
+  {
+   "file": "bench/corpus/170.txt",
+   "issue": 170,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/170",
+   "comment_id": null,
+   "sha256": "3ed4870c7b970326d09f4716a120f7c8b0aa3052d92896a1b7d5994e7d5a09e9"
+  },
+  {
+   "file": "bench/corpus/171.txt",
+   "issue": 171,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/171",
+   "comment_id": null,
+   "sha256": "e92d874614207a88ef4ae8930ca87c31749f0dc90b7114c4dc9f489ae1c2ddac"
+  },
+  {
+   "file": "bench/corpus/173.txt",
+   "issue": 173,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/173",
+   "comment_id": null,
+   "sha256": "a3f519ddcd0060491d5cee260ab880ff84b47b4d1a3b8662c4b7d6703b7e9d17"
+  },
+  {
+   "file": "bench/corpus/174.txt",
+   "issue": 174,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/174",
+   "comment_id": null,
+   "sha256": "388e08e6bb04ce91645c0f43241a955aeb89e0bd5e1310bed30f8e3fa2b62a20"
+  },
+  {
+   "file": "bench/corpus/177.txt",
+   "issue": 177,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/177",
+   "comment_id": null,
+   "sha256": "f878ff67aac5aef1062d9e2ad3e920ad00ff9f605400ce6108c6b969a79efa9f"
+  },
+  {
+   "file": "bench/corpus/178.txt",
+   "issue": 178,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/178",
+   "comment_id": null,
+   "sha256": "af0195a3417389406c455047c5ac0f3470312c62cc9eee41e8b05e09cb3909f5"
+  },
+  {
+   "file": "bench/corpus/179.txt",
+   "issue": 179,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/179",
+   "comment_id": null,
+   "sha256": "7fccdcdd7d18dc7313c553b7f3aac647b2533f81fb7ef3ec8b7f59fae6c90819"
+  },
+  {
+   "file": "bench/corpus/180.txt",
+   "issue": 180,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/180",
+   "comment_id": null,
+   "sha256": "4057957241dbe737b306020c741246be82d50c4ea20ff54a3659b87078f2fab1"
+  },
+  {
+   "file": "bench/corpus/188.txt",
+   "issue": 188,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/188",
+   "comment_id": null,
+   "sha256": "a23fe8bc90ecec7e64e447c23aef2a8cb2db46cb80eb650a305c697cdf177eb7"
+  },
+  {
+   "file": "bench/corpus/190.txt",
+   "issue": 190,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/190",
+   "comment_id": null,
+   "sha256": "c5e4c5af6f929d3f40c9e830ea7e76510799786a49edeb8523900bd19b61f6ac"
+  },
+  {
+   "file": "bench/corpus/192.txt",
+   "issue": 192,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/192",
+   "comment_id": null,
+   "sha256": "f01c394b1bbab76f73895f286173846472b897f7b16f8a290a2d02568ba2b919"
+  },
+  {
+   "file": "bench/corpus/193.txt",
+   "issue": 193,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/193",
+   "comment_id": null,
+   "sha256": "e2eb18ec4a32e2c242874b38f183b6f2495d28d89c33d73b97972c21e02f50eb"
+  },
+  {
+   "file": "bench/corpus/194.txt",
+   "issue": 194,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/194",
+   "comment_id": null,
+   "sha256": "e6bba86921c68123e18e89d9ea0298d5917f2f1e094d116f6986bfdb90fbf497"
+  },
+  {
+   "file": "bench/corpus/195.txt",
+   "issue": 195,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/195",
+   "comment_id": null,
+   "sha256": "1e44b991ff91c10635c976ef1fc99bf3fcc6291edc75ad81c0efda081c374b1b"
+  },
+  {
+   "file": "bench/corpus/200.txt",
+   "issue": 200,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/200",
+   "comment_id": null,
+   "sha256": "c6db28c27a409bdd2e9f2f5e5606e7d9855168a4f4de67f812818b5f1dec25de"
+  },
+  {
+   "file": "bench/corpus/202.txt",
+   "issue": 202,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/202",
+   "comment_id": null,
+   "sha256": "04a32ecdf6d9271a82e6d31c9dbccc38da91918fb64bd73af3026e6dab7cec48"
+  },
+  {
+   "file": "bench/corpus/205.txt",
+   "issue": 205,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/205",
+   "comment_id": null,
+   "sha256": "8812d5d748bb7635f7b030478515fa8b0c844d82ff63dd5c44db4f074559aeac"
+  },
+  {
+   "file": "bench/corpus/207.txt",
+   "issue": 207,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/207",
+   "comment_id": null,
+   "sha256": "e6b970ace0b765546ba9747fa9dcc343b864ce9669da5718dde6aa0a7d6294aa"
+  },
+  {
+   "file": "bench/corpus/208.txt",
+   "issue": 208,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/208",
+   "comment_id": null,
+   "sha256": "59d148e9f209b2074a190f6295cddb2a1434862b2d682715d5919415604f6e41"
+  },
+  {
+   "file": "bench/corpus/215.txt",
+   "issue": 215,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/215",
+   "comment_id": null,
+   "sha256": "c1e43495feb3c747e1b69b30d4d48e2b278e0be4ec4eb233513ba3bbc8b420eb"
+  },
+  {
+   "file": "bench/corpus/216.txt",
+   "issue": 216,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/216",
+   "comment_id": null,
+   "sha256": "e0d5178a5100a31e8d6e7f642ec61cfe76fa6acbdf17ec2e6bfd8dfcda972ea1"
+  },
+  {
+   "file": "bench/corpus/221.txt",
+   "issue": 221,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/221",
+   "comment_id": null,
+   "sha256": "a244afaefb1ad017bb7beced2f7a476456c4656ebe0dac596ed2ee6328d60099"
+  },
+  {
+   "file": "bench/corpus/224.txt",
+   "issue": 224,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/224",
+   "comment_id": null,
+   "sha256": "a97397deddfdf65f061593d1cdfff2db5615d2217247e339313a556a810ab767"
+  },
+  {
+   "file": "bench/corpus/225.txt",
+   "issue": 225,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/225",
+   "comment_id": null,
+   "sha256": "8f9faee992dbd2cbcd96def3c7d15f923356c352f2e925685d408bdb5294ceca"
+  },
+  {
+   "file": "bench/corpus/235.txt",
+   "issue": 235,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/235",
+   "comment_id": null,
+   "sha256": "3aa9043c4c5b0c6b8785b87c4549ab2a08816ec642e78d927dc4f3f86b5c7fe2"
+  },
+  {
+   "file": "bench/corpus/237.txt",
+   "issue": 237,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/237",
+   "comment_id": null,
+   "sha256": "a534421c7805911154e2746f85854e512f71d8da99a4a948fd44ba2d70623bd4"
+  },
+  {
+   "file": "bench/corpus/245.txt",
+   "issue": 245,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/245",
+   "comment_id": null,
+   "sha256": "e3cb3cc7dcd646c578d70addb6218f37014a7c376a14d5c11ff96fc713d167e0"
+  },
+  {
+   "file": "bench/corpus/248.txt",
+   "issue": 248,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/248",
+   "comment_id": null,
+   "sha256": "b604fce5a9b95b83938f57bc8ea8f0b4a00d02e5d95549c4123dbc8114eb7fe3"
+  },
+  {
+   "file": "bench/corpus/249.txt",
+   "issue": 249,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/249",
+   "comment_id": null,
+   "sha256": "840adbd5d5d6f52e6b8878ab34b765d0bcaebbebdd9ce32738bd88e676b69998"
+  },
+  {
+   "file": "bench/corpus/254.txt",
+   "issue": 254,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/254",
+   "comment_id": null,
+   "sha256": "30cb208ae5ff979e8123c0211fa4020696a4eb9886ee1246006a06e18ab643de"
+  },
+  {
+   "file": "bench/corpus/262.txt",
+   "issue": 262,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/262",
+   "comment_id": null,
+   "sha256": "c84e27d8d4dfed7c0f231b3aca1cb192d1dac112bd10888fc84ed024e4f6a7d4"
+  },
+  {
+   "file": "bench/corpus/265.txt",
+   "issue": 265,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/265",
+   "comment_id": null,
+   "sha256": "6c21933d26c5602b976995064cc899e02e4d6b22b7d54d051a6561858e0c1b48"
+  },
+  {
+   "file": "bench/corpus/267.txt",
+   "issue": 267,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/267",
+   "comment_id": null,
+   "sha256": "d3ef32a0375e342fc1eb214641661f5bb08e48202f943d3baf57901afee8cf94"
+  },
+  {
+   "file": "bench/corpus/283.txt",
+   "issue": 283,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/283",
+   "comment_id": null,
+   "sha256": "051b74fdd0121174ef207512cf1b41a3725cec3a5e7a79e51a83da300be12eb8"
+  },
+  {
+   "file": "bench/corpus/284.txt",
+   "issue": 284,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/284",
+   "comment_id": null,
+   "sha256": "73abed167d46c75acde3ad0f71ad6aeefe7253b2fb0bec014a197c87a4a1f98a"
+  },
+  {
+   "file": "bench/corpus/286.txt",
+   "issue": 286,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/286",
+   "comment_id": null,
+   "sha256": "e40605dd5ec6cfbfcce96951a3fd237f6fa4bd699e0230326948094da7be117f"
+  },
+  {
+   "file": "bench/corpus/291.txt",
+   "issue": 291,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/291",
+   "comment_id": null,
+   "sha256": "41d907acdf488ad5d69b072116fbdcccbaba5974d56db83274186cfbe5f00680"
+  },
+  {
+   "file": "bench/corpus/294.txt",
+   "issue": 294,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/294",
+   "comment_id": null,
+   "sha256": "6cd945c12d40a894bffc2bb7901534fbdad7b0fe10cb4879d699afa7042d3b98"
+  },
+  {
+   "file": "bench/corpus/295.txt",
+   "issue": 295,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/295",
+   "comment_id": null,
+   "sha256": "c21310e8009118763e6bb2e3830721de617ed216a7737f37d09d4b6db5e9be23"
+  },
+  {
+   "file": "bench/corpus/298.txt",
+   "issue": 298,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/298",
+   "comment_id": null,
+   "sha256": "03af3b1a2325287d164b33e50000d6b40829148603850519eefb6dae7f263324"
+  },
+  {
+   "file": "bench/corpus/299.txt",
+   "issue": 299,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/299",
+   "comment_id": null,
+   "sha256": "99654b9eb6bdaf30ed3d6757ee2436f987f1583ace46654f4195687df961bd65"
+  },
+  {
+   "file": "bench/corpus/303.txt",
+   "issue": 303,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/303",
+   "comment_id": null,
+   "sha256": "6837ef058746334138dd13ba625d8e91d4b2d9539ccc51034f3ad69d3e492e1e"
+  },
+  {
+   "file": "bench/corpus/309.txt",
+   "issue": 309,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/309",
+   "comment_id": null,
+   "sha256": "4a6eebc289d3194d40bbbae93f6cdcb9ab5ae48c57ac742ebf4f7d8ed54f0c92"
+  },
+  {
+   "file": "bench/corpus/315.txt",
+   "issue": 315,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/315",
+   "comment_id": null,
+   "sha256": "727821faf81961b03a32266d24264818d3e3a0d5999897d938c7a53604877be1"
+  },
+  {
+   "file": "bench/corpus/323.txt",
+   "issue": 323,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/323",
+   "comment_id": null,
+   "sha256": "eb8cdb9ce5c161379015a048215fb21947758073146a2e20c68e53b8a1ab84bc"
+  },
+  {
+   "file": "bench/corpus/324.txt",
+   "issue": 324,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/324",
+   "comment_id": null,
+   "sha256": "9816025f564516ad64d443eefe35f4ffabbd2e2620fe0d565752d045f3fc3d24"
+  },
+  {
+   "file": "bench/corpus/325.txt",
+   "issue": 325,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/325",
+   "comment_id": null,
+   "sha256": "a6bfd37a8c17705ec7d2c76117fd4988ac4ab2096393c91123cac41d8eb4c52f"
+  },
+  {
+   "file": "bench/corpus/326.txt",
+   "issue": 326,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/326",
+   "comment_id": null,
+   "sha256": "da3e8b9d8b53eaa6c83fa10f68606091131443924e88171729a1b6f925bae077"
+  },
+  {
+   "file": "bench/corpus/327.txt",
+   "issue": 327,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/327",
+   "comment_id": null,
+   "sha256": "28c63ec159cc39424d7b3c6bd7be72440710ac46cd9015079a4542070da9db93"
+  },
+  {
+   "file": "bench/corpus/328.txt",
+   "issue": 328,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/328",
+   "comment_id": null,
+   "sha256": "4ad3900a9ada1f6a84a6d2a6886322deab3c6917cc2595bba556a36dbfb09d74"
+  },
+  {
+   "file": "bench/corpus/330.txt",
+   "issue": 330,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/330",
+   "comment_id": null,
+   "sha256": "dbd66409d99fb267b3319fd3d0855366da2ac3853d7169506cb50fd1ca0d7360"
+  },
+  {
+   "file": "bench/corpus/331.txt",
+   "issue": 331,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/331",
+   "comment_id": null,
+   "sha256": "927b291c7a9f7a6d7b9a4e651be47cacb8e4805956db70ff0c21a2a88436eceb"
+  },
+  {
+   "file": "bench/corpus/332.txt",
+   "issue": 332,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/332",
+   "comment_id": null,
+   "sha256": "f4d5e0b369eaa6e732a64930cc67b31ec589d670da482e53a1ad888cb737c221"
+  },
+  {
+   "file": "bench/corpus/334.txt",
+   "issue": 334,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/334",
+   "comment_id": null,
+   "sha256": "381e944b8f0a56ea42fa243781ca94665b857ee53c83bd6996f4400ba994e972"
+  },
+  {
+   "file": "bench/corpus/337.txt",
+   "issue": 337,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/337",
+   "comment_id": null,
+   "sha256": "de1463ac596353cbecad5953fe85d5c894e38ae097383e202cc3237a3349b552"
+  },
+  {
+   "file": "bench/corpus/340.txt",
+   "issue": 340,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/340",
+   "comment_id": null,
+   "sha256": "a935011d92bd620e26b29def2f1ef033d28b3594381edd1276ccc70ae37295e0"
+  },
+  {
+   "file": "bench/corpus/349.txt",
+   "issue": 349,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/349",
+   "comment_id": null,
+   "sha256": "47fa972b203648fa0047c39bf52be3ab12569eb80e404ea8a8e28ea5b12c00f8"
+  },
+  {
+   "file": "bench/corpus/350.txt",
+   "issue": 350,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/350",
+   "comment_id": null,
+   "sha256": "80f4fe60e8285e13958343e08cd38283590ebff76bfe9ce81e6f2cdc8f9a095c"
+  },
+  {
+   "file": "bench/corpus/351.txt",
+   "issue": 351,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/351",
+   "comment_id": null,
+   "sha256": "b00571021c483d648e1e300c30caf7b5aa8e0f12bd276f90ea48fbbef2433df0"
+  },
+  {
+   "file": "bench/corpus/352.txt",
+   "issue": 352,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/352",
+   "comment_id": null,
+   "sha256": "5c2e40f3cfcdf77c72c992c03478f47d5cb5b629df3b25a76b747433ee734c38"
+  },
+  {
+   "file": "bench/corpus/356.txt",
+   "issue": 356,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/356",
+   "comment_id": null,
+   "sha256": "255cd383d7adbd9724904bbd7f2b2c8a82f0ff15937c056a5ba4b168509ac8b5"
+  },
+  {
+   "file": "bench/corpus/360.txt",
+   "issue": 360,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/360",
+   "comment_id": null,
+   "sha256": "97581ad81c6a0b032a76d798bd8a4067c6fcfa81c4ee514bb507c56475956cb3"
+  },
+  {
+   "file": "bench/corpus/372.txt",
+   "issue": 372,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/372",
+   "comment_id": null,
+   "sha256": "7c20a9e147d2fbe0c1a0acf7d4843c2aa466613477db6044312e568c35cb843d"
+  },
+  {
+   "file": "bench/corpus/376.txt",
+   "issue": 376,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/376",
+   "comment_id": null,
+   "sha256": "f40c6eae2bc392a4107576113fe17711f8aa23f915a46923d9f16dd5d1eabf13"
+  },
+  {
+   "file": "bench/corpus/379.txt",
+   "issue": 379,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/379",
+   "comment_id": null,
+   "sha256": "324f812a8b2fe6a861b9cecde710a347f808c604a33c4da04fa44e257fa3f76a"
+  },
+  {
+   "file": "bench/corpus/381.txt",
+   "issue": 381,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/381",
+   "comment_id": null,
+   "sha256": "e4546855715a8a18019e973a20dd8855e3a7c48b15bfcf2f69bdef8f4a906a1e"
+  },
+  {
+   "file": "bench/corpus/390.txt",
+   "issue": 390,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/390",
+   "comment_id": null,
+   "sha256": "69535387d930a51409c6eec8f53d78c7ab4b5052f5ea5d2d20b8df1105adbf01"
+  },
+  {
+   "file": "bench/corpus/391.txt",
+   "issue": 391,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/391",
+   "comment_id": null,
+   "sha256": "9da2de101b5515d2da5a6f09e3c444a6a5775805aa1c4862c5eae29ce12a97a9"
+  },
+  {
+   "file": "bench/corpus/394.txt",
+   "issue": 394,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/394",
+   "comment_id": null,
+   "sha256": "1cea25e362202ce45d8250ea28cffcda77bb69944a6d681e1b0b3a3dbda6437e"
+  },
+  {
+   "file": "bench/corpus/397.txt",
+   "issue": 397,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/397",
+   "comment_id": null,
+   "sha256": "db0f9b995bbf5dc37d6a2b0449112e83cc5485f4086bef4ecdebd6525a46aeef"
+  },
+  {
+   "file": "bench/corpus/398.txt",
+   "issue": 398,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/398",
+   "comment_id": null,
+   "sha256": "0375f5ef096c1b66131142c9aa7dd38d060d5bcc03fb324d4e572e2ce161fb3f"
+  },
+  {
+   "file": "bench/corpus/401.txt",
+   "issue": 401,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/401",
+   "comment_id": null,
+   "sha256": "5842365f4e0cf7e95020344e62fd689bd5c6b09807109105e16ced778980e677"
+  },
+  {
+   "file": "bench/corpus/405.txt",
+   "issue": 405,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/405",
+   "comment_id": null,
+   "sha256": "1d2b879dfc4d85cdc02d2937f932a1ee6f3565a90cfedaf05e107c011dbc0ebe"
+  },
+  {
+   "file": "bench/corpus/406.txt",
+   "issue": 406,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/406",
+   "comment_id": null,
+   "sha256": "327c5ed053defe176158f48af058f354be03e3331a58bdbc40b4951691e563bb"
+  },
+  {
+   "file": "bench/corpus/418.txt",
+   "issue": 418,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/418",
+   "comment_id": null,
+   "sha256": "5d8283fb5ab2bd3a0744ec4d36e2454c95a6a882301f25f6f802a46caba6e9f4"
+  },
+  {
+   "file": "bench/corpus/419.txt",
+   "issue": 419,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/419",
+   "comment_id": null,
+   "sha256": "d1fe63c2e9af81e3e2f4db2db25880a6a8d89c90a1cd180756b055d317b1456d"
+  },
+  {
+   "file": "bench/corpus/420.txt",
+   "issue": 420,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/420",
+   "comment_id": null,
+   "sha256": "d16428cc616ce02e96290f22b68ca98a0aa8fa42f1a0d192ee30b3c0a9acfba5"
+  },
+  {
+   "file": "bench/corpus/425.txt",
+   "issue": 425,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/425",
+   "comment_id": null,
+   "sha256": "e1f648f78a19aec1245be51652badab9489f63ed54623e93e061133f5a16853c"
+  },
+  {
+   "file": "bench/corpus/427.txt",
+   "issue": 427,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/427",
+   "comment_id": null,
+   "sha256": "2d7a605fd0fca521378c254b142fe304cfcb364ee57791fb692c1e23a8e143ec"
+  },
+  {
+   "file": "bench/corpus/430.txt",
+   "issue": 430,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/430",
+   "comment_id": null,
+   "sha256": "eafe757c711ebcd19fa5722e51713f6012ee63523dc91877b36674d50dfdc587"
+  },
+  {
+   "file": "bench/corpus/439.txt",
+   "issue": 439,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/439",
+   "comment_id": null,
+   "sha256": "6239bf4a84ac5deeeed73804c5f15b80df9b09d834251f33701c204ec122f2f6"
+  },
+  {
+   "file": "bench/corpus/440.txt",
+   "issue": 440,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/440",
+   "comment_id": null,
+   "sha256": "356f05bd71f73239365ff0f85e3b29394bd005b4873141fb4ea0407b9db02e3f"
+  },
+  {
+   "file": "bench/corpus/441.txt",
+   "issue": 441,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/441",
+   "comment_id": null,
+   "sha256": "da233f5542c463fba3aba3a068bbbab69b5fe8e00e264833cc5603d4bc9f029d"
+  },
+  {
+   "file": "bench/corpus/445.txt",
+   "issue": 445,
+   "url": "https://github.com/Azure/arm-template-whatif/issues/445",
+   "comment_id": null,
+   "sha256": "18688840535b29f447edd852695ef1753cc96d2dd916f0c11cc213ac39532464"
+  },
+  {
+   "file": "bench/real/repo-biceplessons.txt",
+   "title": "BicepLessons ParentChildDelete",
+   "source": "https://github.com/Gordonby/BicepLessons/blob/main/ParentChildDelete.md",
+   "raw": "https://raw.githubusercontent.com/Gordonby/BicepLessons/9c3e1050fd3724a36a2dab57c70f85a92a4b1a87/ParentChildDelete.md",
+   "sha256": "a5fdb3d4a5dc3ddc0cfd8a72c478b9521866cd780fe2b0d18b8a1d10d34bfd89"
+  }
+ ]
+}

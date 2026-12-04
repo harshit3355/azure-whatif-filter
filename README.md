@@ -84,9 +84,9 @@ Checked against real output. In what-if JSON pasted in [#163](https://github.com
 
 ### Frozen run (rules at 2622693)
 
-The text and table in this section are the result as measured in the commit named in the heading and are not recomputed. The rules changed after seeing them (next sections), so `go run ./cmd/bench -split heldout` on the current rules gives different numbers and is no longer a valid held-out score; check out `2622693` to reproduce the frozen figures.
+The text and table in this section are the result as measured in the commit named in the heading and are not recomputed. The rules changed after seeing them (next sections), so `go run ./cmd/bench -split heldout` on the current rules gives different numbers and is no longer a valid held-out score; to reproduce the frozen figures, fetch the corpus (below), then check out `2622693`; the fetched files are untracked and stay in place.
 
-`go run ./cmd/bench -split heldout` scores the rules on what-if text pasted into issues of [Azure/arm-template-whatif](https://github.com/Azure/arm-template-whatif). `bench/corpus/` holds one file per issue (151 issues paste usable pretty-form output); `bench/labels.json` labels each issue with the quote that justifies it; `bench/make_corpus.py` and `bench/make_labels.py` rebuild both from the public issue dump.
+`go run ./cmd/bench -split heldout` scores the rules on what-if text pasted into issues of [Azure/arm-template-whatif](https://github.com/Azure/arm-template-whatif). `bench/corpus/` gets one file per issue (151 issues paste usable pretty-form output). The corpus is fetched from the source issues rather than stored in this repository: `python3 bench/make_corpus.py` rebuilds it from the GitHub API, using `bench/manifest.json` (each file's issue URL, comment id and SHA-256), and replaces every GUID as it writes, so no subscription ID is kept; equal GUIDs within a file stay equal. The fetched, redacted corpus gives the same results as the copy the runs below were measured on, byte for byte (`reports/design.md`, `reports/benchmark.md`, `reports/real.md`). `bench/labels.json` labels each issue with the quote that justifies it; `bench/make_labels.py` rebuilds it from the public issue dump.
 
 Labels come from the issue text only. `noise`: the reporter says no change or no noise was expected, or calls the output a false positive, so every pasted property change in that issue counts as noise. `real`: a change the reporter says they made or expect (two lines: `tags.app` added on purpose in #299, `privateIPAddress` expected in #208). `unknown`: no statement either way; counted, never scored. NoEffect lines are always `unknown`, because what-if already marks them. Issues are split by the SHA-256 of the issue number (even first byte: design, odd: held-out); issues that a rule was written from count as design (#425 moved from held-out for that reason). The seven newest rules were added after reading design issues only and committed (2622693) before the held-out set was run once.
 
@@ -132,7 +132,7 @@ The narrowing lowers recall. It was not measured on the held-out set, and the de
 
 ### New real-change set (public docs, not the old split)
 
-`bench/real/` holds 8 what-if outputs from sources that are not in the issue corpus, one file each, with a source URL in the file and in `bench/real/labels.json`:
+`bench/real/` holds 8 what-if outputs from sources that are not in the issue corpus, one file each, with a source URL in the file and in `bench/real/labels.json`. Seven are stored here under their licences ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)); the BicepLessons page has no licence, so `bench/make_corpus.py` fetches it with the corpus:
 
 - Microsoft Learn pages (MicrosoftDocs/azure-docs): the Bicep and the ARM template what-if pages (the same vnet tutorial twice, plus the `utcNow()` example) and the deployment stacks what-if page (two examples).
 - A blog post (OneUptime), the BicepLessons `ParentChildDelete` write-up and the az-deployment-denoise README (noise examples).
@@ -196,4 +196,4 @@ Limits:
 
 ## License
 
-All rights reserved; see [LICENSE](LICENSE). The third-party what-if output under `bench/` is not covered by it: each file names its source (`bench/recorded/sources.json` for the recorded responses), and it keeps its own licence.
+All rights reserved; see [LICENSE](LICENSE). The third-party what-if output under `bench/` is not covered by it: each file names its source (`bench/recorded/sources.json` for the recorded responses) and keeps its own licence, listed with the required notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The issue corpus and the BicepLessons page are not stored here; `bench/make_corpus.py` fetches them.

@@ -1,3 +1,5 @@
 /bin/
 *.exe
 /dist/
+/bench/corpus/
+/bench/real/repo-biceplessons.txt
