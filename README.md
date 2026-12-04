@@ -12,6 +12,8 @@ Two safety rules: a whole-resource Create or Delete is never dropped, and a prop
 
 ## Usage
 
+The code is public for reading; for permission to use it, open an issue.
+
 ```sh
 az deployment group what-if -g my-rg -f main.bicep --no-pretty-print \
   | azure-whatif-filter -summary summary.md -json filtered.json
@@ -194,4 +196,4 @@ Limits:
 
 ## License
 
-Apache 2.0, see [LICENSE](LICENSE).
+All rights reserved; see [LICENSE](LICENSE). The third-party what-if output under `bench/` is not covered by it: each file names its source (`bench/recorded/sources.json` for the recorded responses), and it keeps its own licence.
