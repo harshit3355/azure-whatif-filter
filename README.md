@@ -67,7 +67,7 @@ The filtered JSON is the input with only the noise deltas removed. Every other k
 
 - `potentialChanges` are kept as they are and are not filtered. What-if could not decide whether they change anything, so any entry counts as a real change: exit code 2, and the summary says how many there are. (Earlier versions dropped them from the output and did not count them.)
 - `diagnostics` are kept as they are and listed in the Markdown summary.
-- This note postdates the frozen benchmark run below; its Limits line about dropped fields describes the tool at that commit.
+- This behaviour arrived in 83ce705, after the benchmark runs below; the recorded-responses run (d959b7a) used the earlier behaviour, as its Limits note says.
 
 ## Build and test
 
@@ -186,7 +186,7 @@ Limits:
 - 25 of the 26 third-party lines are `unknown`; the 9 removed there were never checked against any intent, and all 9 come from rules whose evidence is an issue, not this deployment.
 - The API example is documentation, not a recording.
 - Recorded responses from the CLI test run on one account and API version; the real-world mix of resource types is far larger.
-- Deployment-stack what-if responses (12 in the CLI recordings) use a different schema and are not read. `potentialChanges` and `diagnostics` (present in the short-circuiting recording, where the policy `if.equals` change is a potential change) are not filtered, and the filtered JSON output does not carry them: a limit of the tool I found while reading these files, not changed here.
+- Deployment-stack what-if responses (12 in the CLI recordings) use a different schema and are not read. `potentialChanges` and `diagnostics` (present in the short-circuiting recording, where the policy `if.equals` change is a potential change) are not filtered. In this run (d959b7a) the filtered JSON output did not carry them and they did not count as real changes, a limit I found while reading these files. It was fixed afterwards in 83ce705: both are now kept in the output, and a potential change counts as real (see [What the output keeps](#what-the-output-keeps)). This run was not repeated.
 - No Azure subscription was used. Everything is read from public files.
 
 ## Prior art
