@@ -10,6 +10,8 @@ This tool reads what-if output, either the JSON from `--no-pretty-print` or the 
 
 Two safety rules: a whole-resource Create or Delete is never dropped, and a property change that no rule matches is always kept. Resources with changeType `Deploy` or `Unsupported` count as real changes, because what-if could not say they are unchanged.
 
+Write-up on Medium: [5.5% Recall, 1 Real Change Hidden: Filtering Azure What-If Noise](https://medium.com/@harshitnagila555/5-5-recall-1-real-change-hidden-filtering-azure-what-if-noise-d10904c1a71d)
+
 ## Usage
 
 The code is public for reading; for permission to use it, open an issue.
